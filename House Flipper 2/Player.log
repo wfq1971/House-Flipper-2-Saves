@@ -25,7 +25,7 @@ Direct3D:
 [Physics::Module] Threading Mode: Multi-Threaded
 <RI> Initializing input.
 Using Windows.Gaming.Input
-UnloadTime: 219.996900 ms
+UnloadTime: 0.984200 ms
 ThreadLog initialized.
 UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
 UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
@@ -147,134 +147,6 @@ Empyrean.ExecutorFramework.LoadingMode:ModeEnter()
 Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
 Empyrean.ExecutorFramework.Executor:Update()
 
-The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
-UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
-UnityEngine.AssetBundle:LoadAsset(String)
-Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
-Empyrean.AssetMapping.Locator:GetObject()
-Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
-Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
-Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
-Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
-Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
-
-[ line 1531894968]
-
-The referenced script on this Behaviour (Game Object '<null>') is missing!
-UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
-UnityEngine.AssetBundle:LoadAsset(String)
-Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
-Empyrean.AssetMapping.Locator:GetObject()
-Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
-Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
-Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
-Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
-Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
-
-[ line 1531894616]
-
-The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
-UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
-UnityEngine.AssetBundle:LoadAsset(String)
-Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
-Empyrean.AssetMapping.Locator:GetObject()
-Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
-Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
-Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
-Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
-Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
-
-[ line 1531894968]
-
-The referenced script on this Behaviour (Game Object '<null>') is missing!
-UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
-UnityEngine.AssetBundle:LoadAsset(String)
-Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
-Empyrean.AssetMapping.Locator:GetObject()
-Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
-Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
-Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
-Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
-Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
-
-[ line 1531894616]
-
-The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
-UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
-UnityEngine.AssetBundle:LoadAsset(String)
-Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
-Empyrean.AssetMapping.Locator:GetObject()
-Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
-Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
-Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
-Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
-Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
-
-[ line 1531894968]
-
-The referenced script on this Behaviour (Game Object '<null>') is missing!
-UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
-UnityEngine.AssetBundle:LoadAsset(String)
-Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
-Empyrean.AssetMapping.Locator:GetObject()
-Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
-Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
-Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
-Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
-Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
-
-[ line 1531894616]
-
-The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
-UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
-UnityEngine.AssetBundle:LoadAsset(String)
-Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
-Empyrean.AssetMapping.Locator:GetObject()
-Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
-Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
-Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
-Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
-Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
-
-[ line 1531894968]
-
-The referenced script on this Behaviour (Game Object '<null>') is missing!
-UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
-UnityEngine.AssetBundle:LoadAsset(String)
-Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
-Empyrean.AssetMapping.Locator:GetObject()
-Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
-Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
-Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
-Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
-Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
-Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
-
-[ line 1531894616]
-
 Hf2 Splash Screen 4K (UnityEngine.VideoClip) prepared
 UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
 UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
@@ -282,12 +154,133 @@ UnityEngine.Logger:Log(LogType, Object)
 UnityEngine.Debug:Log(Object)
 Empyrean.HouseFlipper2.HF2SplashScreen:OnPrepareCompleted(VideoPlayer)
 
-Hf2 Splash Screen 4K (UnityEngine.VideoClip) ended playing
-UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
-UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
-UnityEngine.Logger:Log(LogType, Object)
-UnityEngine.Debug:Log(Object)
-Empyrean.HouseFlipper2.HF2SplashScreen:OnVideoEnded(VideoPlayer)
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1484185528]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1484185176]
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1484185528]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1484185176]
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1484185528]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1484185176]
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1484185528]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1484185176]
 
 AMD_animated_4K_VP8_60fps_YUV420 (UnityEngine.VideoClip) prepared
 UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
@@ -335,7 +328,7 @@ Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
 Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
 Empyrean.ExecutorFramework.Executor:Update()
 
-[ line 1531894872]
+[ line 1484185432]
 
 The referenced script on this Behaviour (Game Object '<null>') is missing!
 UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
@@ -354,7 +347,7 @@ Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
 Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
 Empyrean.ExecutorFramework.Executor:Update()
 
-[ line 1531894520]
+[ line 1484185080]
 
 The referenced script (Coffee.UIExtensions.UIParticle) on this Behaviour is missing!
 UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
@@ -373,7 +366,7 @@ Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
 Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
 Empyrean.ExecutorFramework.Executor:Update()
 
-[ line 1531893848]
+[ line 1484184408]
 
 The referenced script on this Behaviour (Game Object 'Particles') is missing!
 UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
@@ -392,7 +385,7 @@ Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
 Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
 Empyrean.ExecutorFramework.Executor:Update()
 
-[ line 1531894520]
+[ line 1484185080]
 
 [Steam] DLC Installed: Deluxe
 UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
@@ -629,7 +622,7 @@ Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
 Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
 Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
 
-[ItemArticleServices] 5903 articles loaded [643] ms.
+[ItemArticleServices] 5903 articles loaded [461] ms.
 UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
 UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
 UnityEngine.Logger:Log(LogType, Object)
@@ -669,7 +662,7 @@ Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
 Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
 Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
 
-[ line 1531894152]
+[ line 1484184712]
 
 The referenced script on this Behaviour (Game Object '<null>') is missing!
 UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
@@ -692,7 +685,7 @@ Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
 Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
 Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
 
-[ line 1531893800]
+[ line 1484184360]
 
 The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
 UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
@@ -715,7 +708,7 @@ Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
 Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
 Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
 
-[ line 1531894152]
+[ line 1484184712]
 
 The referenced script on this Behaviour (Game Object '<null>') is missing!
 UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
@@ -738,7 +731,7 @@ Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
 Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
 Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
 
-[ line 1531893800]
+[ line 1484184360]
 
 The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
 UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
@@ -761,7 +754,7 @@ Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
 Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
 Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
 
-[ line 1531894152]
+[ line 1484184712]
 
 The referenced script on this Behaviour (Game Object '<null>') is missing!
 UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
@@ -784,7 +777,7 @@ Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
 Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
 Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
 
-[ line 1531893800]
+[ line 1484184360]
 
 The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
 UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
@@ -807,7 +800,7 @@ Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
 Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
 Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
 
-[ line 1531894152]
+[ line 1484184712]
 
 The referenced script on this Behaviour (Game Object '<null>') is missing!
 UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
@@ -830,7 +823,7 @@ Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
 Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
 Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
 
-[ line 1531893800]
+[ line 1484184360]
 
 The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
 UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
@@ -853,7 +846,7 @@ Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
 Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
 Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
 
-[ line 1531894152]
+[ line 1484184712]
 
 The referenced script on this Behaviour (Game Object '<null>') is missing!
 UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
@@ -876,7 +869,7 @@ Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
 Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
 Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
 
-[ line 1531893800]
+[ line 1484184360]
 
 Uploading Crash Report
 IOException: The resource PluralExpressionLexer.bin cannot be found in the assembly Karambolo.PO
@@ -1137,5 +1130,25 @@ UnityEngine.Debug:Log(Object)
 Empyrean.HouseFlipper2.FilesystemUtils:HighlightFileInFileManager(String)
 Empyrean.HouseFlipper2.UI.DegradedStateOverlay:<OnInitialise>g__ShowLogsAndOpenZendesk|9_1()
 UnityEngine.Events.UnityEvent:Invoke()
-Empyrean.HouseFlipper2.Tooltips.TooltipButton:Update()
+UnityEngine.EventSystems.ExecuteEvents:Execute(GameObject, BaseEventData, EventFunction`1)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:ProcessPointerButton(ButtonState&, PointerEventData)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:ProcessPointer(PointerModel&)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:Process()
+UnityEngine.EventSystems.EventSystem:Update()
 
+[Executor] Calling OnGameExits
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.ExecutorFramework.Executor:CallOnGameExitsOnSystems()
+
+Releasing render texture that is set as Camera.targetTexture!
+Releasing render texture that is set as Camera.targetTexture!
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
