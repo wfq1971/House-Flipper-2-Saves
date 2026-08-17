@@ -1,0 +1,1141 @@
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.3.7f1 (696ec25a53d1)
+[Subsystems] Discovering subsystems at path S:/SteamLibrary/steamapps/common/House Flipper 2/HouseFlipper2_Data/UnitySubsystems
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 3060
+[D3D12 Device Filter] Driver Version: 32.0.16.1088
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 12115 MB
+[D3D12 Device Filter] Processor Count: 8
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3060 (ID=0x2504)
+    Vendor:   NVIDIA
+    VRAM:     12115 MB
+    Driver:   32.0.16.1088
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+Using Windows.Gaming.Input
+UnloadTime: 219.996900 ms
+ThreadLog initialized.
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+
+[Executor] Start
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.ExecutorFramework.Executor:Start()
+
+[Executor] Entering mode EarlyBootstrapMode
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+[RepeatingLogsCollapse] Enable log collapsing after 2 repeated logs in a row.
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.CustomLogger.Implementation.RepeatingLogsCollapseManager:Init()
+Empyrean.HouseFlipper2.RepeatingLogsCollapseInitSystem:OnLoadAsync()
+Empyrean.ExecutorFramework.<LoadAsync>d__13:MoveNext()
+Empyrean.ExecutorFramework.<RunAllSystems>d__10:MoveNext()
+Empyrean.ExecutorFramework.LoadingMode:RunAllSystems()
+Empyrean.ExecutorFramework.LoadingMode:ModeEnter()
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+Uploading Crash Report
+IOException: The resource PluralExpressionLexer.bin cannot be found in the assembly Karambolo.PO
+  at Hime.Redist.Lexer.Automaton.Find (System.Type type, System.String resource) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.PluralExpression.PluralExpressionLexer..cctor () [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POCatalog.TrySetPluralFormSelector (System.String expression) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POParser.ParsePluralForms (System.String line, System.String value) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POParser.ParseHeader (Karambolo.PO.POSingularEntry entry) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POParser.Parse (System.IO.TextReader reader) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.PoRepository.Read (System.String path) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.PoRepository+<GetLanguageEntries>d__7.MoveNext () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LoadedLocale..ctor (Empyrean.HouseFlipper2.Localization.Locale locale, System.Collections.Generic.IEnumerable`1[T] entries) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LoadedLocaleCache.<Get>g__Load|1_0 (Empyrean.HouseFlipper2.Localization.LoadedLocaleCache+<>c__DisplayClass1_0& ) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LoadedLocaleCache.Get (Empyrean.HouseFlipper2.Localization.Locale locale) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.HF2Loc.SetLocale (Empyrean.HouseFlipper2.Localization.Locale locale, System.Boolean forceReload) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.HF2Loc.TryToSetLocale (Empyrean.HouseFlipper2.Localization.Locale locale) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LocalizationBootstrapSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LocalizationBootstrapSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingSystem.LoadAsync (System.Single globalStartTime) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.ModeEnter () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.DoSwitchMode (System.Type& nextModeType) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.Update () [0x00000] in <00000000000000000000000000000000>:0 
+Rethrow as TypeInitializationException: The type initializer for 'Karambolo.PO.PluralExpression.PluralExpressionLexer' threw an exception.
+  at Karambolo.PO.POCatalog.TrySetPluralFormSelector (System.String expression) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POParser.ParsePluralForms (System.String line, System.String value) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POParser.ParseHeader (Karambolo.PO.POSingularEntry entry) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POParser.Parse (System.IO.TextReader reader) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.PoRepository.Read (System.String path) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.PoRepository+<GetLanguageEntries>d__7.MoveNext () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LoadedLocale..ctor (Empyrean.HouseFlipper2.Localization.Locale locale, System.Collections.Generic.IEnumerable`1[T] entries) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LoadedLocaleCache.<Get>g__Load|1_0 (Empyrean.HouseFlipper2.Localization.LoadedLocaleCache+<>c__DisplayClass1_0& ) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LoadedLocaleCache.Get (Empyrean.HouseFlipper2.Localization.Locale locale) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.HF2Loc.SetLocale (Empyrean.HouseFlipper2.Localization.Locale locale, System.Boolean forceReload) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.HF2Loc.TryToSetLocale (Empyrean.HouseFlipper2.Localization.Locale locale) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LocalizationBootstrapSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LocalizationBootstrapSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingSystem.LoadAsync (System.Single globalStartTime) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.ModeEnter () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.DoSwitchMode (System.Type& nextModeType) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.Update () [0x00000] in <00000000000000000000000000000000>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at Cysharp.Threading.Tasks.UniTask+ExceptionResultSource.GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingSystem.LoadAsync (System.Single globalStartTime) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.ModeEnter () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.DoSwitchMode (System.Type& nextModeType) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.Update () [0x00000] in <00000000000000000000000000000000>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at Cysharp.Threading.Tasks.UniTask+ExceptionResultSource.GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask+WhenAllPromise.TryInvokeContinuation (Cysharp.Threading.Tasks.UniTask+WhenAllPromise self, Cysharp.Threading.Tasks.UniTask+Awaiter& awaiter) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask+WhenAllPromise..ctor (Cysharp.Threading.Tasks.UniTask[] tasks, System.Int32 tasksLength) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask.WhenAll (System.Collections.Generic.IEnumerable`1[T] tasks) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.ModeEnter () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.DoSwitchMode (System.Type& nextModeType) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.Update () [0x00000] in <00000000000000000000000000000000>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.ModeEnter () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.DoSwitchMode (System.Type& nextModeType) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.Update () [0x00000] in <00000000000000000000000000000000>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at Cysharp.Threading.Tasks.UniTask+ExceptionResultSource.GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskExtensions.Forget (Cysharp.Threading.Tasks.UniTask task) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.ModeEnter () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.DoSwitchMode (System.Type& nextModeType) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.Update () [0x00000] in <00000000000000000000000000000000>:0 
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+Cysharp.Threading.Tasks.UniTaskScheduler:PublishUnobservedTaskException(Exception)
+Cysharp.Threading.Tasks.UniTaskExtensions:Forget(UniTask)
+Empyrean.ExecutorFramework.LoadingMode:ModeEnter()
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894968]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894616]
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894968]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894616]
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894968]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894616]
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894968]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+Empyrean.HouseFlipper2.AssetReferencersBootstrapSystem:LoadAssetReferencers()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__2:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodules>d__4:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermodulesBuild>d__5:MoveNext()
+Empyrean.HouseFlipper2.<LoadSupermoduleFromBuild>d__7:MoveNext()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__78:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894616]
+
+Hf2 Splash Screen 4K (UnityEngine.VideoClip) prepared
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.HF2SplashScreen:OnPrepareCompleted(VideoPlayer)
+
+Hf2 Splash Screen 4K (UnityEngine.VideoClip) ended playing
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.HF2SplashScreen:OnVideoEnded(VideoPlayer)
+
+AMD_animated_4K_VP8_60fps_YUV420 (UnityEngine.VideoClip) prepared
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.HF2SplashScreen:OnPrepareCompleted(VideoPlayer)
+
+AMD_animated_4K_VP8_60fps_YUV420 (UnityEngine.VideoClip) ended playing
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.HF2SplashScreen:OnVideoEnded(VideoPlayer)
+
+[FMOD] Please add an 'FMOD Studio Listener' component to your camera in the scene for correct 3D positioning of sounds.
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:LogWarning(Object)
+FMODUnity.RuntimeManager:Update()
+
+[Executor] Entering mode EarlyStartupMode
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.UI.MasterCanvasBootstrapSystem:InitAfterInjections()
+Empyrean.ExecutorFramework.Executor:PerformInjections(T)
+Empyrean.ExecutorFramework.Executor:GetOrMakeSystem(Type)
+Empyrean.ExecutorFramework.ExecutorMode:ModeCreate()
+Empyrean.ExecutorFramework.LoadingMode:ModeCreate()
+Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+[ line 1531894872]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.UI.MasterCanvasBootstrapSystem:InitAfterInjections()
+Empyrean.ExecutorFramework.Executor:PerformInjections(T)
+Empyrean.ExecutorFramework.Executor:GetOrMakeSystem(Type)
+Empyrean.ExecutorFramework.ExecutorMode:ModeCreate()
+Empyrean.ExecutorFramework.LoadingMode:ModeCreate()
+Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+[ line 1531894520]
+
+The referenced script (Coffee.UIExtensions.UIParticle) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.UI.MasterCanvasBootstrapSystem:InitAfterInjections()
+Empyrean.ExecutorFramework.Executor:PerformInjections(T)
+Empyrean.ExecutorFramework.Executor:GetOrMakeSystem(Type)
+Empyrean.ExecutorFramework.ExecutorMode:ModeCreate()
+Empyrean.ExecutorFramework.LoadingMode:ModeCreate()
+Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+[ line 1531893848]
+
+The referenced script on this Behaviour (Game Object 'Particles') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.UI.MasterCanvasBootstrapSystem:InitAfterInjections()
+Empyrean.ExecutorFramework.Executor:PerformInjections(T)
+Empyrean.ExecutorFramework.Executor:GetOrMakeSystem(Type)
+Empyrean.ExecutorFramework.ExecutorMode:ModeCreate()
+Empyrean.ExecutorFramework.LoadingMode:ModeCreate()
+Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+[ line 1531894520]
+
+[Steam] DLC Installed: Deluxe
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.PlatformIntegration.<>c__DisplayClass25_0:<RunDLCSubscriptionRefresher>g__RefreshSingleSubscription|2(Boolean&, AppId, String)
+Empyrean.HouseFlipper2.PlatformIntegration.<>c__DisplayClass25_0:<RunDLCSubscriptionRefresher>g__RefreshDLCsSubscriptions|1()
+Empyrean.HouseFlipper2.PlatformIntegration.<<RunDLCSubscriptionRefresher>g__AsyncRefresher|0>d:MoveNext()
+Empyrean.HouseFlipper2.PlatformIntegration.SteamPlatformIntegrationHelper:RunDLCSubscriptionRefresher()
+Empyrean.HouseFlipper2.PlatformIntegration.SteamPlatformIntegrationHelper:TryInitWithSteamID()
+Empyrean.HouseFlipper2.PlatformIntegration.<Init>d__22:MoveNext()
+Empyrean.HouseFlipper2.PlatformIntegration.SteamPlatformIntegrationHelper:Init()
+Empyrean.HouseFlipper2.PlatformIntegration.<InitializePlatformIntegration>d__6:MoveNext()
+Empyrean.HouseFlipper2.PlatformIntegration.PlatformIntegrationSystem:InitAfterInjections()
+Empyrean.ExecutorFramework.Executor:PerformInjections(T)
+Empyrean.ExecutorFramework.Executor:GetOrMakeSystem(Type)
+Empyrean.ExecutorFramework.ExecutorMode:ModeCreate()
+Empyrean.ExecutorFramework.LoadingMode:ModeCreate()
+Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+[Steam] DLC Installed: Coop
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.PlatformIntegration.<>c__DisplayClass25_0:<RunDLCSubscriptionRefresher>g__RefreshSingleSubscription|2(Boolean&, AppId, String)
+Empyrean.HouseFlipper2.PlatformIntegration.<>c__DisplayClass25_0:<RunDLCSubscriptionRefresher>g__RefreshDLCsSubscriptions|1()
+Empyrean.HouseFlipper2.PlatformIntegration.<<RunDLCSubscriptionRefresher>g__AsyncRefresher|0>d:MoveNext()
+Empyrean.HouseFlipper2.PlatformIntegration.SteamPlatformIntegrationHelper:RunDLCSubscriptionRefresher()
+Empyrean.HouseFlipper2.PlatformIntegration.SteamPlatformIntegrationHelper:TryInitWithSteamID()
+Empyrean.HouseFlipper2.PlatformIntegration.<Init>d__22:MoveNext()
+Empyrean.HouseFlipper2.PlatformIntegration.SteamPlatformIntegrationHelper:Init()
+Empyrean.HouseFlipper2.PlatformIntegration.<InitializePlatformIntegration>d__6:MoveNext()
+Empyrean.HouseFlipper2.PlatformIntegration.PlatformIntegrationSystem:InitAfterInjections()
+Empyrean.ExecutorFramework.Executor:PerformInjections(T)
+Empyrean.ExecutorFramework.Executor:GetOrMakeSystem(Type)
+Empyrean.ExecutorFramework.ExecutorMode:ModeCreate()
+Empyrean.ExecutorFramework.LoadingMode:ModeCreate()
+Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+[Steam] DLC Installed: Scooby
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.PlatformIntegration.<>c__DisplayClass25_0:<RunDLCSubscriptionRefresher>g__RefreshSingleSubscription|2(Boolean&, AppId, String)
+Empyrean.HouseFlipper2.PlatformIntegration.<>c__DisplayClass25_0:<RunDLCSubscriptionRefresher>g__RefreshDLCsSubscriptions|1()
+Empyrean.HouseFlipper2.PlatformIntegration.<<RunDLCSubscriptionRefresher>g__AsyncRefresher|0>d:MoveNext()
+Empyrean.HouseFlipper2.PlatformIntegration.SteamPlatformIntegrationHelper:RunDLCSubscriptionRefresher()
+Empyrean.HouseFlipper2.PlatformIntegration.SteamPlatformIntegrationHelper:TryInitWithSteamID()
+Empyrean.HouseFlipper2.PlatformIntegration.<Init>d__22:MoveNext()
+Empyrean.HouseFlipper2.PlatformIntegration.SteamPlatformIntegrationHelper:Init()
+Empyrean.HouseFlipper2.PlatformIntegration.<InitializePlatformIntegration>d__6:MoveNext()
+Empyrean.HouseFlipper2.PlatformIntegration.PlatformIntegrationSystem:InitAfterInjections()
+Empyrean.ExecutorFramework.Executor:PerformInjections(T)
+Empyrean.ExecutorFramework.Executor:GetOrMakeSystem(Type)
+Empyrean.ExecutorFramework.ExecutorMode:ModeCreate()
+Empyrean.ExecutorFramework.LoadingMode:ModeCreate()
+Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+[Steam] DLC Installed: Sakura
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.PlatformIntegration.<>c__DisplayClass25_0:<RunDLCSubscriptionRefresher>g__RefreshSingleSubscription|2(Boolean&, AppId, String)
+Empyrean.HouseFlipper2.PlatformIntegration.<>c__DisplayClass25_0:<RunDLCSubscriptionRefresher>g__RefreshDLCsSubscriptions|1()
+Empyrean.HouseFlipper2.PlatformIntegration.<<RunDLCSubscriptionRefresher>g__AsyncRefresher|0>d:MoveNext()
+Empyrean.HouseFlipper2.PlatformIntegration.SteamPlatformIntegrationHelper:RunDLCSubscriptionRefresher()
+Empyrean.HouseFlipper2.PlatformIntegration.SteamPlatformIntegrationHelper:TryInitWithSteamID()
+Empyrean.HouseFlipper2.PlatformIntegration.<Init>d__22:MoveNext()
+Empyrean.HouseFlipper2.PlatformIntegration.SteamPlatformIntegrationHelper:Init()
+Empyrean.HouseFlipper2.PlatformIntegration.<InitializePlatformIntegration>d__6:MoveNext()
+Empyrean.HouseFlipper2.PlatformIntegration.PlatformIntegrationSystem:InitAfterInjections()
+Empyrean.ExecutorFramework.Executor:PerformInjections(T)
+Empyrean.ExecutorFramework.Executor:GetOrMakeSystem(Type)
+Empyrean.ExecutorFramework.ExecutorMode:ModeCreate()
+Empyrean.ExecutorFramework.LoadingMode:ModeCreate()
+Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+[AVProMovieCapture] Init version: 5.0.2 (plugin v5.0.0f1-ultra) with GPU NVIDIA GeForce RTX 3060 Direct3D 11.0 [level 11.1] OS: Windows 10  (10.0.19045) 64bit
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+RenderHeads.Media.AVProMovieCapture.CaptureBase:Awake()
+UnityEngine.Object:Internal_CloneSingle(Object)
+UnityEngine.Object:Instantiate(T)
+Empyrean.HouseFlipper2.RenderingBootstrapSystem:InitAfterInjections()
+Empyrean.ExecutorFramework.Executor:PerformInjections(T)
+Empyrean.ExecutorFramework.Executor:GetOrMakeSystem(Type)
+Empyrean.ExecutorFramework.ExecutorMode:ModeCreate()
+Empyrean.ExecutorFramework.LoadingMode:ModeCreate()
+Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+Switched to Online Networking.
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.Networking.Common.NetworkInitializationSystem:<InitAfterInjections>g__InitBackends|4_2()
+Empyrean.ExecutorFramework.Executor:PerformInjections(T)
+Empyrean.ExecutorFramework.Executor:GetOrMakeSystem(Type)
+Empyrean.ExecutorFramework.ExecutorMode:ModeCreate()
+Empyrean.ExecutorFramework.LoadingMode:ModeCreate()
+Empyrean.ExecutorFramework.Executor:GetOrMakeMode(Type)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+[Executor] Entering mode BootstrapMode
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+Adding LoadingScreen to visibleScreens
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.UIHelper:LogIfLoadingScreen(UiScreenBase, ScreenOperation)
+Empyrean.HouseFlipper2.UIHelper:HandleScreenVisibilityChanged(UiScreenBase, Boolean)
+Empyrean.HouseFlipper2.UI.UiScreenBase:SetVisible(Boolean)
+Empyrean.HouseFlipper2.UI.<OnLoadAsync>d__16:MoveNext()
+Empyrean.HouseFlipper2.UI.LoadingScreenMonitoringAndSyncSystem:OnLoadAsync()
+Empyrean.ExecutorFramework.<LoadAsync>d__13:MoveNext()
+Empyrean.ExecutorFramework.<RunAllSystems>d__10:MoveNext()
+Empyrean.ExecutorFramework.LoadingMode:RunAllSystems()
+Empyrean.ExecutorFramework.LoadingMode:ModeEnter()
+Empyrean.ExecutorFramework.Executor:DoSwitchMode(Type&)
+Empyrean.ExecutorFramework.Executor:Update()
+
+Attempting unload of logosyfirm_4k-1
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.HF2SplashScreen:UnloadTheStuff()
+
+Attempting release of VideoRT
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.HF2SplashScreen:UnloadTheStuff()
+
+Build information
+Release: True
+
+Identifier: cor-20260630-023756-Core-win-a5de2538+13
+Project: Core
+Platform: StandaloneWindows64
+UTC DateTime: 2026-06-30 02:37:56
+Unity Version: 6000.3.7f1
+User: builder
+Machine: BLD-15
+Commit Hash: a5de2538e66357c703323a35092e6f94310c947f
+Core Commit Hash: a5de2538e66357c703323a35092e6f94310c947f
+Build link: https://build.empyrean.games/job/HF2-bulk-stable/1668/
+
+Identifier: sup-20260630-023401-Singularity-win-a5de2538+5
+Project: Singularity
+Platform: StandaloneWindows64
+UTC DateTime: 2026-06-30 02:34:01
+Unity Version: 6000.3.7f1
+User: builder
+Machine: BLD-15
+Commit Hash: a5de2538e66357c703323a35092e6f94310c947f
+Core Commit Hash: a5de2538e66357c703323a35092e6f94310c947f
+Build link: https://build.empyrean.games/job/HF2-bulk-stable/1668/
+App Version: 1.12.4.0
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.Config.LoadingConfigSystem:LogBuildInformation()
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+Printing Build Infos for current build
+Identifier: cor-20260630-023756-Core-win-a5de2538+13
+Project: Core
+Platform: StandaloneWindows64
+UTC DateTime: 2026-06-30 02:37:56
+Unity Version: 6000.3.7f1
+User: builder
+Machine: BLD-15
+Commit Hash: a5de2538e66357c703323a35092e6f94310c947f
+Core Commit Hash: a5de2538e66357c703323a35092e6f94310c947f
+Build link: https://build.empyrean.games/job/HF2-bulk-stable/1668/
+
+Printing Build Infos for current build
+Identifier: sup-20260630-023401-Singularity-win-a5de2538+5
+Project: Singularity
+Platform: StandaloneWindows64
+UTC DateTime: 2026-06-30 02:34:01
+Unity Version: 6000.3.7f1
+User: builder
+Machine: BLD-15
+Commit Hash: a5de2538e66357c703323a35092e6f94310c947f
+Core Commit Hash: a5de2538e66357c703323a35092e6f94310c947f
+Build link: https://build.empyrean.games/job/HF2-bulk-stable/1668/
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ItemArticleServices] 5903 articles loaded [643] ms.
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.ItemArticlesDataStore:ReloadAllByGuidPredicate(Func`2)
+Empyrean.HouseFlipper2.<LoadItems>d__21:MoveNext()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__19:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource:TrySignalCompletion(UniTaskStatus)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.ContentLoadingSystem:<GetLoadingActions>b__20_12()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__19:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource:TrySignalCompletion(UniTaskStatus)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894152]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.ContentLoadingSystem:<GetLoadingActions>b__20_12()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__19:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource:TrySignalCompletion(UniTaskStatus)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531893800]
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.ContentLoadingSystem:<GetLoadingActions>b__20_12()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__19:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource:TrySignalCompletion(UniTaskStatus)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894152]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.ContentLoadingSystem:<GetLoadingActions>b__20_12()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__19:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource:TrySignalCompletion(UniTaskStatus)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531893800]
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.ContentLoadingSystem:<GetLoadingActions>b__20_12()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__19:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource:TrySignalCompletion(UniTaskStatus)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894152]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.ContentLoadingSystem:<GetLoadingActions>b__20_12()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__19:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource:TrySignalCompletion(UniTaskStatus)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531893800]
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.ContentLoadingSystem:<GetLoadingActions>b__20_12()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__19:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource:TrySignalCompletion(UniTaskStatus)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894152]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.ContentLoadingSystem:<GetLoadingActions>b__20_12()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__19:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource:TrySignalCompletion(UniTaskStatus)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531893800]
+
+The referenced script (UnityEditor.Rendering.HighDefinition.MaterialExternalReferences) on this Behaviour is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.ContentLoadingSystem:<GetLoadingActions>b__20_12()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__19:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource:TrySignalCompletion(UniTaskStatus)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531894152]
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+UnityEngine.AssetBundle:LoadAsset_Internal(String, Type)
+UnityEngine.AssetBundle:LoadAsset(String)
+Empyrean.AssetMapping.Locator:LoadObjectFromBundle()
+Empyrean.AssetMapping.Locator:GetObject()
+Empyrean.AssetMapping.<AcquireAssetsByLabel>d__29`1:MoveNext()
+System.Collections.Generic.List`1:AddEnumerable(IEnumerable`1)
+System.Collections.Generic.List`1:InsertRange(Int32, IEnumerable`1)
+Empyrean.HouseFlipper2.ContentLoadingSystem:<GetLoadingActions>b__20_12()
+Empyrean.HouseFlipper2.<OnLoadAsync>d__19:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource:TrySignalCompletion(UniTaskStatus)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[ line 1531893800]
+
+Uploading Crash Report
+IOException: The resource PluralExpressionLexer.bin cannot be found in the assembly Karambolo.PO
+  at Hime.Redist.Lexer.Automaton.Find (System.Type type, System.String resource) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.PluralExpression.PluralExpressionLexer..cctor () [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POCatalog.TrySetPluralFormSelector (System.String expression) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POParser.ParsePluralForms (System.String line, System.String value) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POParser.ParseHeader (Karambolo.PO.POSingularEntry entry) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POParser.Parse (System.IO.TextReader reader) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.PoRepository.Read (System.String path) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.PoRepository+<GetLanguageEntries>d__7.MoveNext () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LoadedLocale..ctor (Empyrean.HouseFlipper2.Localization.Locale locale, System.Collections.Generic.IEnumerable`1[T] entries) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LoadedLocaleCache.<Get>g__Load|1_0 (Empyrean.HouseFlipper2.Localization.LoadedLocaleCache+<>c__DisplayClass1_0& ) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LoadedLocaleCache.Get (Empyrean.HouseFlipper2.Localization.Locale locale) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.HF2Loc.SetLocale (Empyrean.HouseFlipper2.Localization.Locale locale, System.Boolean forceReload) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.HF2Loc.TryToSetLocale (Empyrean.HouseFlipper2.Localization.Locale locale) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LocalizationBootstrapSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LocalizationBootstrapSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingSystem.LoadAsync (System.Single globalStartTime) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.ModeEnter () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.DoSwitchMode (System.Type& nextModeType) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.Update () [0x00000] in <00000000000000000000000000000000>:0 
+Rethrow as TypeInitializationException: The type initializer for 'Karambolo.PO.PluralExpression.PluralExpressionLexer' threw an exception.
+  at Karambolo.PO.POCatalog.TrySetPluralFormSelector (System.String expression) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POParser.ParsePluralForms (System.String line, System.String value) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POParser.ParseHeader (Karambolo.PO.POSingularEntry entry) [0x00000] in <00000000000000000000000000000000>:0 
+  at Karambolo.PO.POParser.Parse (System.IO.TextReader reader) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.PoRepository.Read (System.String path) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.PoRepository+<GetLanguageEntries>d__7.MoveNext () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LoadedLocale..ctor (Empyrean.HouseFlipper2.Localization.Locale locale, System.Collections.Generic.IEnumerable`1[T] entries) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LoadedLocaleCache.<Get>g__Load|1_0 (Empyrean.HouseFlipper2.Localization.LoadedLocaleCache+<>c__DisplayClass1_0& ) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LoadedLocaleCache.Get (Empyrean.HouseFlipper2.Localization.Locale locale) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.HF2Loc.SetLocale (Empyrean.HouseFlipper2.Localization.Locale locale, System.Boolean forceReload) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.HF2Loc.TryToSetLocale (Empyrean.HouseFlipper2.Localization.Locale locale) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LocalizationBootstrapSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LocalizationBootstrapSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingSystem.LoadAsync (System.Single globalStartTime) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.ModeEnter () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.DoSwitchMode (System.Type& nextModeType) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.Update () [0x00000] in <00000000000000000000000000000000>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at Cysharp.Threading.Tasks.UniTask+ExceptionResultSource.GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingSystem.LoadAsync (System.Single globalStartTime) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.ModeEnter () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.DoSwitchMode (System.Type& nextModeType) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.Update () [0x00000] in <00000000000000000000000000000000>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at Cysharp.Threading.Tasks.UniTask+ExceptionResultSource.GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask+WhenAllPromise.TryInvokeContinuation (Cysharp.Threading.Tasks.UniTask+WhenAllPromise self, Cysharp.Threading.Tasks.UniTask+Awaiter& awaiter) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask+WhenAllPromise..ctor (Cysharp.Threading.Tasks.UniTask[] tasks, System.Int32 tasksLength) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask.WhenAll (System.Collections.Generic.IEnumerable`1[T] tasks) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.ModeEnter () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.DoSwitchMode (System.Type& nextModeType) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.Update () [0x00000] in <00000000000000000000000000000000>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.ModeEnter () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.DoSwitchMode (System.Type& nextModeType) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.Update () [0x00000] in <00000000000000000000000000000000>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at Cysharp.Threading.Tasks.UniTask+ExceptionResultSource.GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskExtensions.Forget (Cysharp.Threading.Tasks.UniTask task) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.ModeEnter () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.DoSwitchMode (System.Type& nextModeType) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.Executor.Update () [0x00000] in <00000000000000000000000000000000>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.CompilerServices.AsyncUniTask`1[TStateMachine].GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingSystem.LoadAsync (System.Single globalStartTime) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetException (System.Exception error) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LocalizationSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSource.TrySignalCompletion (Cysharp.Threading.Tasks.UniTaskStatus status) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Config.LoadingConfigSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Config.InitConfigHelper.InitializeMachineConfig () [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Storage.StorageHelper.LoadJson[T] (Empyrean.StorageAPI.Data.StorageNode storageNode) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.DevTools.StorageErrorInterceptor.Intercept[T] (System.Func`1[TResult] task) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask.RunOnThreadPool[T] (System.Func`1[TResult] func, System.Boolean configureAwait, System.Threading.CancellationToken cancellationToken) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.Internal.ContinuationQueue.RunCore () [0x00000] in <00000000000000000000000000000000>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.CompilerServices.AsyncUniTask`1[TStateMachine].GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask+WhenAllPromise.TryInvokeContinuation (Cysharp.Threading.Tasks.UniTask+WhenAllPromise self, Cysharp.Threading.Tasks.UniTask+Awaiter& awaiter) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask+WhenAllPromise+<>c.<.ctor>b__3_0 (System.Object state) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetException (System.Exception error) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingSystem.LoadAsync (System.Single globalStartTime) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetException (System.Exception error) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LocalizationSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSource.TrySignalCompletion (Cysharp.Threading.Tasks.UniTaskStatus status) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Config.LoadingConfigSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Config.InitConfigHelper.InitializeMachineConfig () [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Storage.StorageHelper.LoadJson[T] (Empyrean.StorageAPI.Data.StorageNode storageNode) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.DevTools.StorageErrorInterceptor.Intercept[T] (System.Func`1[TResult] task) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask.RunOnThreadPool[T] (System.Func`1[TResult] func, System.Boolean configureAwait, System.Threading.CancellationToken cancellationToken) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.Internal.ContinuationQueue.RunCore () [0x00000] in <00000000000000000000000000000000>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetException (System.Exception error) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask+WhenAllPromise+<>c.<.ctor>b__3_0 (System.Object state) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetException (System.Exception error) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingSystem.LoadAsync (System.Single globalStartTime) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetException (System.Exception error) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LocalizationSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSource.TrySignalCompletion (Cysharp.Threading.Tasks.UniTaskStatus status) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Config.LoadingConfigSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Config.InitConfigHelper.InitializeMachineConfig () [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Storage.StorageHelper.LoadJson[T] (Empyrean.StorageAPI.Data.StorageNode storageNode) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.DevTools.StorageErrorInterceptor.Intercept[T] (System.Func`1[TResult] task) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask.RunOnThreadPool[T] (System.Func`1[TResult] func, System.Boolean configureAwait, System.Threading.CancellationToken cancellationToken) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.Internal.ContinuationQueue.RunCore () [0x00000] in <00000000000000000000000000000000>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.CompilerServices.AsyncUniTask`1[TStateMachine].GetResult (System.Int16 token) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskExtensions+<>c.<Forget>b__16_0 (System.Object state) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetException (System.Exception error) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingMode.RunAllSystems () [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetException (System.Exception error) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask+WhenAllPromise+<>c.<.ctor>b__3_0 (System.Object state) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetException (System.Exception error) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.ExecutorFramework.LoadingSystem.LoadAsync (System.Single globalStartTime) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetException (System.Exception error) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Localization.LocalizationSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSource.TrySignalCompletion (Cysharp.Threading.Tasks.UniTaskStatus status) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Config.LoadingConfigSystem.OnLoadAsync () [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Config.InitConfigHelper.InitializeMachineConfig () [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.Storage.StorageHelper.LoadJson[T] (Empyrean.StorageAPI.Data.StorageNode storageNode) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 
+  at Empyrean.HouseFlipper2.DevTools.StorageErrorInterceptor.Intercept[T] (System.Func`1[TResult] task) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1[TResult].TrySetResult (TResult result) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.UniTask.RunOnThreadPool[T] (System.Func`1[TResult] func, System.Boolean configureAwait, System.Threading.CancellationToken cancellationToken) [0x00000] in <00000000000000000000000000000000>:0 
+  at Cysharp.Threading.Tasks.Internal.ContinuationQueue.RunCore () [0x00000] in <00000000000000000000000000000000>:0 
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+Cysharp.Threading.Tasks.UniTaskScheduler:PublishUnobservedTaskException(Exception)
+Cysharp.Threading.Tasks.<>c:<Forget>b__16_0(Object)
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetException(Exception)
+Empyrean.ExecutorFramework.<RunAllSystems>d__10:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetException(Exception)
+Cysharp.Threading.Tasks.<>c:<.ctor>b__3_0(Object)
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetException(Exception)
+Empyrean.ExecutorFramework.<LoadAsync>d__13:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetException(Exception)
+Empyrean.HouseFlipper2.Localization.<OnLoadAsync>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource:TrySignalCompletion(UniTaskStatus)
+Empyrean.HouseFlipper2.Config.<OnLoadAsync>d__5:MoveNext()
+Empyrean.HouseFlipper2.Config.<InitializeMachineConfig>d__6:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.Storage.<LoadJson>d__5`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Empyrean.HouseFlipper2.DevTools.<Intercept>d__14`1:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSourceCore`1:TrySetResult(TResult)
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+Cysharp.Threading.Tasks.Internal.ContinuationQueue:RunCore()
+
+[PlayerProfileMigrator].MigrateProfileVersion5: Start
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.Serialization.PlayerProfileMigrator:MigrateProfileVersion5(JObject)
+Empyrean.HouseFlipper2.Serialization.PlayerProfileMigrator:Migrate(JObject, Int32)
+Empyrean.HouseFlipper2.Serialization.Migration:Migrate()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+System.Threading.ThreadPoolWorkQueue:Dispatch()
+
+[PlayerProfileMigrator].MigrateProfileVersion5: Migrating legacy satisfiedAssessors
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.Serialization.PlayerProfileMigrator:<MigrateProfileVersion5>g__MigrateCollection|3_2(String, String, Action`2, <>c__DisplayClass3_0&)
+Empyrean.HouseFlipper2.Serialization.PlayerProfileMigrator:MigrateProfileVersion5(JObject)
+Empyrean.HouseFlipper2.Serialization.PlayerProfileMigrator:Migrate(JObject, Int32)
+Empyrean.HouseFlipper2.Serialization.Migration:Migrate()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+System.Threading.ThreadPoolWorkQueue:Dispatch()
+
+[PlayerProfileMigrator].MigrateProfileVersion5: Migrating legacy seenAssessors
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.Serialization.PlayerProfileMigrator:<MigrateProfileVersion5>g__MigrateCollection|3_2(String, String, Action`2, <>c__DisplayClass3_0&)
+Empyrean.HouseFlipper2.Serialization.PlayerProfileMigrator:MigrateProfileVersion5(JObject)
+Empyrean.HouseFlipper2.Serialization.PlayerProfileMigrator:Migrate(JObject, Int32)
+Empyrean.HouseFlipper2.Serialization.Migration:Migrate()
+Cysharp.Threading.Tasks.<RunOnThreadPool>d__82`1:MoveNext()
+System.Threading.ThreadPoolWorkQueue:Dispatch()
+
+preferredRegionCallback, r = uae, regionChoosingDS.translatedRegions:Multiplayer/Europe
+Multiplayer/USA East
+Multiplayer/USA West
+Multiplayer/Canada
+Multiplayer/Asia
+Multiplayer/Japan
+Multiplayer/Australia
+Multiplayer/South America
+Multiplayer/India
+Multiplayer/Russia
+Multiplayer/Russia East
+Multiplayer/South Korea
+Multiplayer/South Africa
+Multiplayer/Turkey
+Multiplayer/UAE
+Multiplayer/USA South Central
+Multiplayer/Hong Kong
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.Networking.PhotonBackend.Regions.RegionChoosingHelper:<RefreshPhotonRegion>b__11_0(String)
+Empyrean.HouseFlipper2.Networking.PhotonBackend.Regions.<<PopulateRegions>g__SelectRegion|1>d:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource`1:TrySignalCompletion(UniTaskStatus)
+Photon.Realtime.MonoBehaviourEmpty:Update()
+
+Region selected: uae
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.Networking.PhotonBackend.Regions.<<PopulateRegions>g__SelectRegion|1>d:MoveNext()
+Cysharp.Threading.Tasks.UniTaskCompletionSource`1:TrySignalCompletion(UniTaskStatus)
+Photon.Realtime.MonoBehaviourEmpty:Update()
+
+Highlighting in file manager: C:/Users/john lee/AppData/LocalLow/Frozen District/House Flipper 2/Player.log
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Empyrean.HouseFlipper2.FilesystemUtils:HighlightFileInFileManager(String)
+Empyrean.HouseFlipper2.UI.DegradedStateOverlay:<OnInitialise>g__ShowLogsAndOpenZendesk|9_1()
+UnityEngine.Events.UnityEvent:Invoke()
+Empyrean.HouseFlipper2.Tooltips.TooltipButton:Update()
+
