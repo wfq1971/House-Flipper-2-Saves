@@ -1,0 +1,18 @@
+{
+  "activeProfile": 0,
+  "globalVerticalMovement": true,
+  "measurementsSystem": 0,
+  "inputActionMode": 0,
+  "displayedTimeType": 1,
+  "modsEnabled": true,
+  "lastVersion": "1.8.0.1",
+  "moddingTermsOfUseAccepted": false,
+  "sandboxAutosaveEnabled": true,
+  "sandboxAutosaveInterval": {
+    "intervalMins": 5
+  },
+  "recapDisabled": false,
+  "photonRegion": "au",
+  "gamesightPopupShown": false,
+  "gamesightEnabled": false
+}

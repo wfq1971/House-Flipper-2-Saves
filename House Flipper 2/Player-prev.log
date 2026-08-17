@@ -1,0 +1,615 @@
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+Initialize engine version: 2022.3.51f1 (9f9d16c45e54)
+[Subsystems] Discovering subsystems at path S:/SteamLibrary/steamapps/common/House Flipper 2/HouseFlipper2_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3060 (ID=0x2504)
+    Vendor:   NVIDIA
+    VRAM:     12115 MB
+    Driver:   32.0.16.1088
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.DeallocateOnJobCompletionAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.LowLevel.Unsafe.NativeContainerAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.LowLevel.Unsafe.NativeContainerIsAtomicWriteOnlyAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.LowLevel.Unsafe.NativeContainerIsReadOnlyAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.LowLevel.Unsafe.NativeContainerNeedsThreadIndexAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.LowLevel.Unsafe.NativeContainerSupportsDeallocateOnJobCompletionAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.LowLevel.Unsafe.NativeContainerSupportsDeferredConvertListToArray
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.LowLevel.Unsafe.NativeContainerSupportsMinMaxWriteRestrictionAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.LowLevel.Unsafe.NativeDisableContainerSafetyRestrictionAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.LowLevel.Unsafe.NativeDisableUnsafePtrRestrictionAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.LowLevel.Unsafe.NativeSetClassTypeToNullOnScheduleAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.LowLevel.Unsafe.NativeSetThreadIndexAttribute
+Unable to find method RegisterNativeArrayDisposeJobReflectionData in [UnityEngine.CoreModule.dll]Unity.Collections.NativeArrayDisposeJob
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.NativeDisableParallelForRestrictionAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.NativeFixedLengthAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.NativeMatchesParallelForLengthAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.ReadOnlyAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Collections.WriteOnlyAttribute
+Unable to find type [UnityEngine.CoreModule.dll]Unity.IO.Archive.ArchiveFileInfo
+Unable to find type [UnityEngine.CoreModule.dll]Unity.IO.Archive.ArchiveFileInterface
+Unable to find type [UnityEngine.CoreModule.dll]Unity.IO.Archive.ArchiveHandle
+Unable to find type [UnityEngine.CoreModule.dll]Unity.IO.Archive.ArchiveStatus
+Unable to find type [UnityEngine.CoreModule.dll]Unity.IO.LowLevel.Unsafe.AsyncReadManagerMetricsFilters
+Unable to find type [UnityEngine.CoreModule.dll]Unity.IO.LowLevel.Unsafe.AsyncReadManagerRequestMetric
+Unable to find type [UnityEngine.CoreModule.dll]Unity.IO.LowLevel.Unsafe.FileState
+Unable to find type [UnityEngine.CoreModule.dll]Unity.IO.LowLevel.Unsafe.Priority
+Unable to find method InvokePanicFunction in [UnityEngine.CoreModule.dll]Unity.Jobs.LowLevel.Unsafe.JobsUtility
+Unable to find type [UnityEngine.CoreModule.dll]Unity.Profiling.IgnoredByDeepProfilerAttribute
+Unable to find method PrepareMetadata in [UnityEngine.CoreModule.dll]Unity.Profiling.Memory.MemoryProfiler
+Unable to find method FinalizeSnapshot in [UnityEngine.CoreModule.dll]Unity.Profiling.Memory.MemoryProfiler
+Unable to find method SaveScreenshotToDisk in [UnityEngine.CoreModule.dll]Unity.Profiling.Memory.MemoryProfiler
+Unable to find method GetMovedFromAttributeDataForType in [UnityEngine.CoreModule.dll]UnityEngine._Scripting.APIUpdating.APIUpdaterRuntimeHelpers
+Unable to find method GetObsoleteTypeRedirection in [UnityEngine.CoreModule.dll]UnityEngine._Scripting.APIUpdating.APIUpdaterRuntimeHelpers
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.AnimationCurve
+Unable to find method HasLogCallback in [UnityEngine.CoreModule.dll]UnityEngine.Application
+Unable to find method Internal_ApplicationWantsToQuit in [UnityEngine.CoreModule.dll]UnityEngine.Application
+Unable to find method CallLogCallback in [UnityEngine.CoreModule.dll]UnityEngine.Application
+Unable to find method CallLowMemory in [UnityEngine.CoreModule.dll]UnityEngine.Application
+Unable to find method Internal_ApplicationInit in [UnityEngine.CoreModule.dll]UnityEngine.Application
+Unable to find method Internal_ApplicationQuit in [UnityEngine.CoreModule.dll]UnityEngine.Application
+Unable to find method Internal_ApplicationUnload in [UnityEngine.CoreModule.dll]UnityEngine.Application
+Unable to find method InvokeDeepLinkActivated in [UnityEngine.CoreModule.dll]UnityEngine.Application
+Unable to find method InvokeFocusChanged in [UnityEngine.CoreModule.dll]UnityEngine.Application
+Unable to find method InvokeOnBeforeRender in [UnityEngine.CoreModule.dll]UnityEngine.Application
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.AssemblyFullName
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.AssemblyIsEditorAssembly
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.AssemblyVersion
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.AsyncInstantiateOperation
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.AsyncInstantiateOperationHelper
+Unable to find method SetAsyncInstantiateOperationResult in [UnityEngine.CoreModule.dll]UnityEngine.AsyncInstantiateOperationHelper
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.AsyncOperation
+Unable to find method InvokeCompletionEvent in [UnityEngine.CoreModule.dll]UnityEngine.AsyncOperation
+Unable to find method CheckIsEditorScript in [UnityEngine.CoreModule.dll]UnityEngine.AttributeHelperEngine
+Unable to find method GetDefaultExecutionOrderFor in [UnityEngine.CoreModule.dll]UnityEngine.AttributeHelperEngine
+Unable to find method GetParentTypeDisallowingMultipleInclusion in [UnityEngine.CoreModule.dll]UnityEngine.AttributeHelperEngine
+Unable to find method GetRequiredComponents in [UnityEngine.CoreModule.dll]UnityEngine.AttributeHelperEngine
+Unable to find method WrapBootConfigData in [UnityEngine.CoreModule.dll]UnityEngine.BootConfigData
+Unable to find method FireOnPostRender in [UnityEngine.CoreModule.dll]UnityEngine.Camera
+Unable to find method FireOnPreCull in [UnityEngine.CoreModule.dll]UnityEngine.Camera
+Unable to find method FireOnPreRender in [UnityEngine.CoreModule.dll]UnityEngine.Camera
+Unable to find method Init in [UnityEngine.CoreModule.dll]UnityEngine.ClassLibraryInitializer
+Unable to find method InitAssemblyRedirections in [UnityEngine.CoreModule.dll]UnityEngine.ClassLibraryInitializer
+Unable to find method InitStdErrWithHandle in [UnityEngine.CoreModule.dll]UnityEngine.ClassLibraryInitializer
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Component
+Unable to find method FindKernel in [UnityEngine.CoreModule.dll]UnityEngine.ComputeShader
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.ContextMenu
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Coroutine
+Unable to find method SendEvents in [UnityEngine.CoreModule.dll]UnityEngine.CullingGroup
+Unable to find method InvokeOnTextureLoaded_Internal in [UnityEngine.CoreModule.dll]UnityEngine.CustomRenderTextureManager
+Unable to find method InvokeOnTextureUnloaded_Internal in [UnityEngine.CoreModule.dll]UnityEngine.CustomRenderTextureManager
+Unable to find method CallOverridenDebugHandler in [UnityEngine.CoreModule.dll]UnityEngine.Debug
+Unable to find method IsLoggingEnabled in [UnityEngine.CoreModule.dll]UnityEngine.Debug
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.DisallowMultipleComponent
+Unable to find method FireDisplaysUpdated in [UnityEngine.CoreModule.dll]UnityEngine.Display
+Unable to find method RecreateDisplayList in [UnityEngine.CoreModule.dll]UnityEngine.Display
+Unable to find method RequestLights in [UnityEngine.CoreModule.dll]UnityEngine.Experimental.GlobalIllumination.Lightmapping
+Unable to find method ResetDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Experimental.GlobalIllumination.Lightmapping
+Unable to find method SetDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Experimental.GlobalIllumination.Lightmapping
+Unable to find method GetDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Experimental.GlobalIllumination.Lightmapping
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Experimental.Playables.CameraPlayable
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Experimental.Playables.MaterialEffectPlayable
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Experimental.Playables.TextureMixerPlayable
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Experimental.Playables.TexturePlayableOutput
+Unable to find method Internal_BuiltinRuntimeReflectionSystem_New in [UnityEngine.CoreModule.dll]UnityEngine.Experimental.Rendering.BuiltinRuntimeReflectionSystem
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Experimental.Rendering.ScriptableRuntimeReflectionSystemSettings
+Unable to find method set_Internal_ScriptableRuntimeReflectionSystemSettings_system in [UnityEngine.CoreModule.dll]UnityEngine.Experimental.Rendering.ScriptableRuntimeReflectionSystemSettings
+Unable to find method get_Internal_ScriptableRuntimeReflectionSystemSettings_instance in [UnityEngine.CoreModule.dll]UnityEngine.Experimental.Rendering.ScriptableRuntimeReflectionSystemSettings
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Experimental.Rendering.ScriptableRuntimeReflectionSystemWrapper
+Unable to find method Internal_ScriptableRuntimeReflectionSystemWrapper_TickRealtimeProbes in [UnityEngine.CoreModule.dll]UnityEngine.Experimental.Rendering.ScriptableRuntimeReflectionSystemWrapper
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Experimental.U2D.SpriteIntermediateRendererInfo
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Experimental.U2D.SpriteRendererGroup
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.ExtensionOfNativeClassAttribute
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.FailedToLoadScriptObject
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Gradient
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.ISerializationCallbackReceiver
+Unable to find method OnAfterDeserialize in [UnityEngine.CoreModule.dll]UnityEngine.ISerializationCallbackReceiver
+Unable to find method OnBeforeSerialize in [UnityEngine.CoreModule.dll]UnityEngine.ISerializationCallbackReceiver
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Keyframe
+Unable to find method LightingSettingsDontStripMe in [UnityEngine.CoreModule.dll]UnityEngine.LightingSettings
+Unable to find method Internal_CallLightProbesUpdatedFunction in [UnityEngine.CoreModule.dll]UnityEngine.LightProbes
+Unable to find method Internal_CallNeedsRetetrahedralizationFunction in [UnityEngine.CoreModule.dll]UnityEngine.LightProbes
+Unable to find method Internal_CallTetrahedralizationCompletedFunction in [UnityEngine.CoreModule.dll]UnityEngine.LightProbes
+Unable to find method LowerResBlitTextureDontStripMe in [UnityEngine.CoreModule.dll]UnityEngine.LowerResBlitTexture
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.LowLevel.PlayerLoopSystemInternal
+Unable to find method ManagedStreamLength in [UnityEngine.CoreModule.dll]UnityEngine.ManagedStreamHelpers
+Unable to find method ManagedStreamRead in [UnityEngine.CoreModule.dll]UnityEngine.ManagedStreamHelpers
+Unable to find method ManagedStreamSeek in [UnityEngine.CoreModule.dll]UnityEngine.ManagedStreamHelpers
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Mesh
+Unable to find method DontStripMeshFilter in [UnityEngine.CoreModule.dll]UnityEngine.MeshFilter
+Unable to find method DontStripMeshRenderer in [UnityEngine.CoreModule.dll]UnityEngine.MeshRenderer
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.MonoBehaviour
+Unable to find method RaiseCancellation in [UnityEngine.CoreModule.dll]UnityEngine.MonoBehaviour
+Unable to find method ConnectedCallbackInternal in [UnityEngine.CoreModule.dll]UnityEngine.Networking.PlayerConnection.PlayerConnection
+Unable to find method DisconnectedCallback in [UnityEngine.CoreModule.dll]UnityEngine.Networking.PlayerConnection.PlayerConnection
+Unable to find method MessageCallbackInternal in [UnityEngine.CoreModule.dll]UnityEngine.Networking.PlayerConnection.PlayerConnection
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Object
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.ObjectDispatcher
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Playables.INotificationReceiver
+Unable to find method OnNotify in [UnityEngine.CoreModule.dll]UnityEngine.Playables.INotificationReceiver
+Unable to find method OnBehaviourPause in [UnityEngine.CoreModule.dll]UnityEngine.Playables.IPlayableBehaviour
+Unable to find method OnBehaviourPlay in [UnityEngine.CoreModule.dll]UnityEngine.Playables.IPlayableBehaviour
+Unable to find method OnGraphStart in [UnityEngine.CoreModule.dll]UnityEngine.Playables.IPlayableBehaviour
+Unable to find method OnGraphStop in [UnityEngine.CoreModule.dll]UnityEngine.Playables.IPlayableBehaviour
+Unable to find method OnPlayableCreate in [UnityEngine.CoreModule.dll]UnityEngine.Playables.IPlayableBehaviour
+Unable to find method OnPlayableDestroy in [UnityEngine.CoreModule.dll]UnityEngine.Playables.IPlayableBehaviour
+Unable to find method PrepareFrame in [UnityEngine.CoreModule.dll]UnityEngine.Playables.IPlayableBehaviour
+Unable to find method ProcessFrame in [UnityEngine.CoreModule.dll]UnityEngine.Playables.IPlayableBehaviour
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Playables.Playable
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Playables.PlayableAsset
+Unable to find method Internal_CreatePlayable in [UnityEngine.CoreModule.dll]UnityEngine.Playables.PlayableAsset
+Unable to find method Internal_GetPlayableAssetDuration in [UnityEngine.CoreModule.dll]UnityEngine.Playables.PlayableAsset
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Playables.PlayableBehaviour
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Playables.PlayableOutput
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Playables.ScriptPlayableOutput
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/AnalyticsCoreStatsUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/ARCoreUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/ClearIntermediateRenderers
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/ClearLines
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/DeliverIosPlatformEvents
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/DispatchEventQueueEvents
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/ExecuteMainThreadJobs
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/GpuTimestamp
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/PerformanceAnalyticsUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/Physics2DEarlyUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/PhysicsResetInterpolatedTransformPosition
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/PlayerCleanupCachedData
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/PollHtcsPlayerConnection
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/PollPlayerConnection
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/PresentBeforeUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/ProcessMouseInWindow
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/ProcessRemoteInput
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/RendererNotifyInvisible
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/ResetFrameStatsAfterPresent
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/ScriptRunDelayedStartupFrame
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/SpriteAtlasManagerUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/TangoUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/UnityWebRequestUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/UpdateAsyncInstantiate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/UpdateAsyncReadbackManager
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/UpdateCanvasRectTransform
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/UpdateContentLoading
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/UpdateInputManager
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/UpdateKinect
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/UpdateMainGameViewRect
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/UpdatePreloading
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/UpdateStreamingManager
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/UpdateTextureStreamingManager
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.EarlyUpdate/XRUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/AudioFixedUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/ClearLines
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/DirectorFixedSampleTime
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/DirectorFixedUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/DirectorFixedUpdatePostPhysics
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/LegacyFixedAnimationUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/NewInputFixedUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/Physics2DFixedUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/PhysicsClothFixedUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/PhysicsFixedUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/ScriptRunBehaviourFixedUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/ScriptRunDelayedFixedFrameRate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.FixedUpdate/XRFixedUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Initialization
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Initialization/AsyncUploadTimeSlicedUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Initialization/DirectorSampleTime
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Initialization/ProfilerStartFrame
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Initialization/SynchronizeInputs
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Initialization/SynchronizeState
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Initialization/UpdateCameraMotionVectors
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Initialization/XREarlyUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/BatchModeUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/ClearImmediateRenderers
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/DirectorLateUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/DirectorRenderImage
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/EndGraphicsJobsAfterScriptLateUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/EnlightenRuntimeUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/ExecuteGameCenterCallbacks
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/FinishFrameRendering
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/GraphicsWarmupPreloadedShaders
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/GUIClearEvents
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/InputEndFrame
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/MemoryFrameMaintenance
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/ObjectDispatcherPostLateUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/ParticleSystemEndUpdateAll
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/PhysicsSkinnedClothBeginUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/PhysicsSkinnedClothFinishUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/PlayerEmitCanvasGeometry
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/PlayerRenderUIEBatchModeOffscreen
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/PlayerSendFrameComplete
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/PlayerSendFramePostPresent
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/PlayerSendFrameStarted
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/PlayerUpdateCanvases
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/PresentAfterDraw
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/ProcessWebSendMessages
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/ProfilerEndFrame
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/ProfilerSynchronizeStats
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/ResetInputAxis
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/ScriptRunDelayedDynamicFrameRate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/ShaderHandleErrors
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/SortingGroupsUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/ThreadedLoadingDebug
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/TriggerEndOfFrameCallbacks
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/UpdateAllRenderers
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/UpdateAllSkinnedMeshes
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/UpdateAudio
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/UpdateCanvasRectTransform
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/UpdateCaptureScreenshot
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/UpdateCustomRenderTextures
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/UpdateLightProbeProxyVolumes
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/UpdateRectTransform
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/UpdateResolution
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/UpdateSubstance
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/UpdateVideo
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/UpdateVideoTextures
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/VFXUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/XRPostLateUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/XRPostPresent
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PostLateUpdate/XRPreEndFrame
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/AIUpdatePostScript
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/ConstraintManagerUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/DirectorDeferredEvaluate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/DirectorUpdateAnimationBegin
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/DirectorUpdateAnimationEnd
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/EndGraphicsJobsAfterScriptUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/LegacyAnimationUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/ParticleSystemBeginUpdateAll
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/Physics2DLateUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/PhysicsLateUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/ScriptRunBehaviourLateUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/UIElementsUpdatePanels
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/UpdateMasterServerInterface
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreLateUpdate/UpdateNetworkManager
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreUpdate/AIUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreUpdate/CheckTexFieldInput
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreUpdate/IMGUISendQueuedEvents
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreUpdate/NewInputUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreUpdate/Physics2DUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreUpdate/PhysicsClothUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreUpdate/PhysicsUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreUpdate/SendMouseEvents
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreUpdate/UpdateVideo
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.PreUpdate/WindUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.TimeUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.TimeUpdate/WaitForLastPresentationAndUpdateTime
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Update
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Update/DirectorUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Update/ScriptRunBehaviourUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Update/ScriptRunDelayedDynamicFrameRate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PlayerLoop.Update/ScriptRunDelayedTasks
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.PreferBinarySerialization
+Unable to find method PreloadDataDontStripMe in [UnityEngine.CoreModule.dll]UnityEngine.PreloadData
+Unable to find method OnActiveQualityLevelChanged in [UnityEngine.CoreModule.dll]UnityEngine.QualitySettings
+Unable to find method SendReapplyDrivenProperties in [UnityEngine.CoreModule.dll]UnityEngine.RectTransform
+Unable to find method CallReflectionProbeEvent in [UnityEngine.CoreModule.dll]UnityEngine.ReflectionProbe
+Unable to find method CallSetDefaultReflection in [UnityEngine.CoreModule.dll]UnityEngine.ReflectionProbe
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Rendering.BatchRendererGroup
+Unable to find method InvokeOnPerformCulling in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.BatchRendererGroup
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Rendering.OnDemandRendering
+Unable to find method GetRenderFrameInterval in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.OnDemandRendering
+Unable to find method GetCurrentPipelineAssetType in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.RenderPipelineManager
+Unable to find method CleanupRenderPipeline in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.RenderPipelineManager
+Unable to find method DoRenderLoop_Internal in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.RenderPipelineManager
+Unable to find method HandleRenderPipelineChange in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.RenderPipelineManager
+Unable to find method OnActiveRenderPipelineAssetChanged in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.RenderPipelineManager
+Unable to find method OnActiveRenderPipelineTypeChanged in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.RenderPipelineManager
+Unable to find method FallbackLightmapperByRef in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.SupportedRenderingFeatures
+Unable to find method FallbackMixedLightingModeByRef in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.SupportedRenderingFeatures
+Unable to find method IsAutoAmbientProbeBakingSupported in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.SupportedRenderingFeatures
+Unable to find method IsAutoDefaultReflectionProbeBakingSupported in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.SupportedRenderingFeatures
+Unable to find method IsLightmapBakeTypeSupportedByRef in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.SupportedRenderingFeatures
+Unable to find method IsLightmapperSupportedByRef in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.SupportedRenderingFeatures
+Unable to find method IsLightmapsModeSupportedByRef in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.SupportedRenderingFeatures
+Unable to find method IsMixedLightingModeSupportedByRef in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.SupportedRenderingFeatures
+Unable to find method IsUIOverlayRenderedBySRP in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.SupportedRenderingFeatures
+Unable to find method OverridesLightProbeSystem in [UnityEngine.CoreModule.dll]UnityEngine.Rendering.SupportedRenderingFeatures
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.RequireComponent
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Resolution
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.ResourceRequest
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.RuntimeInitializeOnLoadMethodAttribute
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.SceneManagement.SceneManager
+Unable to find method Internal_ActiveSceneChanged in [UnityEngine.CoreModule.dll]UnityEngine.SceneManagement.SceneManager
+Unable to find method Internal_SceneLoaded in [UnityEngine.CoreModule.dll]UnityEngine.SceneManagement.SceneManager
+Unable to find method Internal_SceneUnloaded in [UnityEngine.CoreModule.dll]UnityEngine.SceneManagement.SceneManager
+Unable to find method LoadFirstScene_Internal in [UnityEngine.CoreModule.dll]UnityEngine.SceneManagement.SceneManager
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.ScriptableObject
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Scripting.PreserveAttribute
+Unable to find method IsManagedCodeWorking in [UnityEngine.CoreModule.dll]UnityEngine.ScriptingUtility
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Serialization.FormerlySerializedAsAttribute
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.SerializeField
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.SerializeReference
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.SetupCoroutine
+Unable to find method InvokeMember in [UnityEngine.CoreModule.dll]UnityEngine.SetupCoroutine
+Unable to find method InvokeMoveNext in [UnityEngine.CoreModule.dll]UnityEngine.SetupCoroutine
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.SkinnedMeshRenderer
+Unable to find method InvokeSpriteChanged in [UnityEngine.CoreModule.dll]UnityEngine.SpriteRenderer
+Unable to find method ExtractStackTrace in [UnityEngine.CoreModule.dll]UnityEngine.StackTraceUtility
+Unable to find method ExtractStringFromExceptionInternal in [UnityEngine.CoreModule.dll]UnityEngine.StackTraceUtility
+Unable to find method SetProjectFolder in [UnityEngine.CoreModule.dll]UnityEngine.StackTraceUtility
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.Transform
+Unable to find method RequestAtlas in [UnityEngine.CoreModule.dll]UnityEngine.U2D.SpriteAtlasManager
+Unable to find method PostRegisteredAtlas in [UnityEngine.CoreModule.dll]UnityEngine.U2D.SpriteAtlasManager
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.U2D.SpriteBone
+Unable to find method RegisterUECatcher in [UnityEngine.CoreModule.dll]UnityEngine.UnhandledExceptionHandler
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.UnityException
+Unable to find method ExecutePendingTasks in [UnityEngine.CoreModule.dll]UnityEngine.UnitySynchronizationContext
+Unable to find method ExecuteTasks in [UnityEngine.CoreModule.dll]UnityEngine.UnitySynchronizationContext
+Unable to find method InitializeSynchronizationContext in [UnityEngine.CoreModule.dll]UnityEngine.UnitySynchronizationContext
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.WaitForEndOfFrame
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.WaitForFixedUpdate
+Unable to find type [UnityEngine.CoreModule.dll]UnityEngine.WaitForSeconds
+Unable to find method DictationRecognizer_InvokeCompletedEvent in [UnityEngine.CoreModule.dll]UnityEngine.Windows.Speech.DictationRecognizer
+Unable to find method DictationRecognizer_InvokeErrorEvent in [UnityEngine.CoreModule.dll]UnityEngine.Windows.Speech.DictationRecognizer
+Unable to find method DictationRecognizer_InvokeHypothesisGeneratedEvent in [UnityEngine.CoreModule.dll]UnityEngine.Windows.Speech.DictationRecognizer
+Unable to find method DictationRecognizer_InvokeResultGeneratedEvent in [UnityEngine.CoreModule.dll]UnityEngine.Windows.Speech.DictationRecognizer
+Unable to find method PhraseRecognitionSystem_InvokeErrorEvent in [UnityEngine.CoreModule.dll]UnityEngine.Windows.Speech.PhraseRecognitionSystem
+Unable to find method PhraseRecognitionSystem_InvokeStatusChangedEvent in [UnityEngine.CoreModule.dll]UnityEngine.Windows.Speech.PhraseRecognitionSystem
+Unable to find method InvokePhraseRecognizedEvent in [UnityEngine.CoreModule.dll]UnityEngine.Windows.Speech.PhraseRecognizer
+Unable to find method MarshalSemanticMeaning in [UnityEngine.CoreModule.dll]UnityEngine.Windows.Speech.PhraseRecognizer
+Unable to find method InvokeOnCapturedPhotoToDiskDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Windows.WebCam.PhotoCapture
+Unable to find method InvokeOnCapturedPhotoToMemoryDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Windows.WebCam.PhotoCapture
+Unable to find method InvokeOnCreatedResourceDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Windows.WebCam.PhotoCapture
+Unable to find method InvokeOnPhotoModeStartedDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Windows.WebCam.PhotoCapture
+Unable to find method InvokeOnPhotoModeStoppedDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Windows.WebCam.PhotoCapture
+Unable to find method InvokeOnCreatedVideoCaptureResourceDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Windows.WebCam.VideoCapture
+Unable to find method InvokeOnStartedRecordingVideoToDiskDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Windows.WebCam.VideoCapture
+Unable to find method InvokeOnStoppedRecordingVideoToDiskDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Windows.WebCam.VideoCapture
+Unable to find method InvokeOnVideoModeStartedDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Windows.WebCam.VideoCapture
+Unable to find method InvokeOnVideoModeStoppedDelegate in [UnityEngine.CoreModule.dll]UnityEngine.Windows.WebCam.VideoCapture
+Crash!!!
+SymInit: Symbol-SearchPath: '.;S:\SteamLibrary\steamapps\common\House Flipper 2;S:/SteamLibrary/steamapps/common/House Flipper 2/HouseFlipper2_Data/Plugins\x86_64;S:/SteamLibrary/steamapps/common/House Flipper 2/HouseFlipper2_Data/Plugins;S:\SteamLibrary\steamapps\common\House Flipper 2;C:\Windows;C:\Windows\system32;', symOptions: 534, UserName: 'john lee'
+OS-Version: 10.0.0
+S:\SteamLibrary\steamapps\common\House Flipper 2\HouseFlipper2.exe:HouseFlipper2.exe (00007FF664430000), size: 688128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2022.3.51.40214
+C:\Windows\SYSTEM32\ntdll.dll:ntdll.dll (00007FF8F65B0000), size: 2064384 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6456
+C:\Windows\System32\KERNEL32.DLL:KERNEL32.DLL (00007FF8F6470000), size: 794624 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5915
+C:\Windows\System32\KERNELBASE.dll:KERNELBASE.dll (00007FF8F42A0000), size: 3104768 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6280
+C:\Windows\SYSTEM32\apphelp.dll:apphelp.dll (00007FF8F11C0000), size: 606208 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6157
+S:\SteamLibrary\steamapps\common\House Flipper 2\UnityPlayer.dll:UnityPlayer.dll (00007FF8477B0000), size: 31666176 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2022.3.51.40214
+C:\Windows\System32\CRYPT32.dll:CRYPT32.dll (00007FF8F3E00000), size: 1429504 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6157
+C:\Windows\System32\ucrtbase.dll:ucrtbase.dll (00007FF8F3C10000), size: 1048576 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\System32\bcrypt.dll:bcrypt.dll (00007FF8F3F60000), size: 159744 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5369
+C:\Windows\System32\USER32.dll:USER32.dll (00007FF8F5400000), size: 1708032 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6456
+C:\Windows\System32\win32u.dll:win32u.dll (00007FF8F41F0000), size: 139264 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6456
+C:\Windows\System32\GDI32.dll:GDI32.dll (00007FF8F5790000), size: 176128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6157
+C:\Windows\System32\gdi32full.dll:gdi32full.dll (00007FF8F3F90000), size: 1150976 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6157
+C:\Windows\System32\msvcp_win.dll:msvcp_win.dll (00007FF8F3D60000), size: 643072 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\System32\ole32.dll:ole32.dll (00007FF8F4AF0000), size: 1224704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5915
+C:\Windows\System32\RPCRT4.dll:RPCRT4.dll (00007FF8F5BE0000), size: 1179648 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6280
+C:\Windows\System32\combase.dll:combase.dll (00007FF8F50A0000), size: 3489792 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6456
+C:\Windows\System32\SHLWAPI.dll:SHLWAPI.dll (00007FF8F4970000), size: 372736 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6392
+C:\Windows\SYSTEM32\VERSION.dll:VERSION.dll (00007FF8EAB00000), size: 40960 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\System32\msvcrt.dll:msvcrt.dll (00007FF8F58A0000), size: 647168 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 7.0.19041.3636
+C:\Windows\System32\SETUPAPI.dll:SETUPAPI.dll (00007FF8F4C20000), size: 4653056 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\System32\cfgmgr32.dll:cfgmgr32.dll (00007FF8F3D10000), size: 319488 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3996
+C:\Windows\System32\ADVAPI32.dll:ADVAPI32.dll (00007FF8F4740000), size: 724992 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6328
+C:\Windows\System32\sechost.dll:sechost.dll (00007FF8F4800000), size: 651264 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6328
+C:\Windows\System32\SHELL32.dll:SHELL32.dll (00007FF8F5D00000), size: 7798784 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6456
+C:\Windows\System32\OLEAUT32.dll:OLEAUT32.dll (00007FF8F5B10000), size: 839680 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\System32\IMM32.dll:IMM32.dll (00007FF8F4710000), size: 192512 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6157
+C:\Windows\System32\WS2_32.dll:WS2_32.dll (00007FF8F48A0000), size: 438272 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\WINMM.dll:WINMM.dll (00007FF8E79B0000), size: 159744 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\OPENGL32.dll:OPENGL32.dll (00007FF86AFA0000), size: 1212416 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\WINHTTP.dll:WINHTTP.dll (00007FF8ECC40000), size: 1089536 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\dwmapi.dll:dwmapi.dll (00007FF8F1880000), size: 188416 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6157
+C:\Windows\SYSTEM32\HID.DLL:HID.DLL (00007FF8F2410000), size: 53248 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\GLU32.dll:GLU32.dll (00007FF8E5730000), size: 180224 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\program files (x86)\steam\gameoverlayrenderer64.dll:gameoverlayrenderer64.dll (00007FF8B6190000), size: 1798144 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.87.82.64
+C:\Windows\System32\PSAPI.DLL:PSAPI.DLL (00007FF8F5780000), size: 32768 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\kernel.appcore.dll:kernel.appcore.dll (00007FF8F1A60000), size: 73728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3758
+C:\Windows\System32\bcryptPrimitives.dll:bcryptPrimitives.dll (000001DA85EB0000), size: 532480 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5007
+C:\Windows\system32\uxtheme.dll:uxtheme.dll (00007FF8F1570000), size: 647168 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\System32\shcore.dll:shcore.dll (00007FF8F5A60000), size: 708608 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\windows.storage.dll:windows.storage.dll (00007FF8F1C60000), size: 8015872 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6456
+C:\Windows\SYSTEM32\Wldp.dll:Wldp.dll (00007FF8F3480000), size: 176128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\profapi.dll:profapi.dll (00007FF8F3B40000), size: 147456 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6033
+S:\SteamLibrary\steamapps\common\House Flipper 2\GameAssembly.dll:GameAssembly.dll (00007FFFF87C0000), size: 126005248 (result: 0), SymType: '-deferred-', PDB: ''
+S:\SteamLibrary\steamapps\common\House Flipper 2\baselib.dll:baselib.dll (00007FF86E240000), size: 430080 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Windows\SYSTEM32\IPHLPAPI.DLL:IPHLPAPI.DLL (00007FF8F2F60000), size: 241664 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\dbghelp.dll:dbghelp.dll (00007FF8E9C30000), size: 2101248 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5848
+C:\Windows\System32\clbcatq.dll:clbcatq.dll (00007FF8F5940000), size: 692224 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2001.12.10941.16384
+C:\Windows\System32\CoreMessaging.dll:CoreMessaging.dll (00007FF8F0E40000), size: 991232 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5915
+S:\SteamLibrary\steamapps\common\House Flipper 2\NVUnityPlugin.DLL:NVUnityPlugin.DLL (00007FF851760000), size: 1609728 (result: 0), SymType: '-deferred-', PDB: ''
+S:\SteamLibrary\steamapps\common\House Flipper 2\HouseFlipper2_Data\Plugins\x86_64\GfxPluginNativeRender-x64.dll:GfxPluginNativeRender-x64.dll (00007FF8B88B0000), size: 118784 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Windows\SYSTEM32\VCRUNTIME140_1.dll:VCRUNTIME140_1.dll (00007FF8E9810000), size: 49152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 14.51.36247.0
+C:\Windows\SYSTEM32\MSVCP140.dll:MSVCP140.dll (00007FF8E37C0000), size: 643072 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 14.51.36247.0
+C:\Windows\SYSTEM32\VCRUNTIME140.dll:VCRUNTIME140.dll (00007FF8E6310000), size: 180224 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 14.51.36247.0
+S:\SteamLibrary\steamapps\common\House Flipper 2\HouseFlipper2_Data\Plugins\x86_64\DynamicLibraryLoaderHelper-x64.dll:DynamicLibraryLoaderHelper-x64.dll (00007FF8C1ED0000), size: 28672 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Windows\System32\MSCTF.dll:MSCTF.dll (000001DB8A660000), size: 1134592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\d3d11.dll:d3d11.dll (00007FF8EEC60000), size: 2506752 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\dxgi.dll:dxgi.dll (00007FF8F2450000), size: 1007616 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvldumdx.dll:nvldumdx.dll (00007FF8D16B0000), size: 827392 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.16.1088
+C:\Windows\SYSTEM32\msasn1.dll:msasn1.dll (00007FF8F3880000), size: 73728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\cryptnet.dll:cryptnet.dll (00007FF8EA9F0000), size: 200704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\cryptbase.dll:cryptbase.dll (00007FF8F33F0000), size: 49152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\drvstore.dll:drvstore.dll (00007FF8EA130000), size: 1339392 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\devobj.dll:devobj.dll (00007FF8F38C0000), size: 208896 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\System32\wintrust.dll:wintrust.dll (00007FF8F4220000), size: 471040 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6456
+C:\Windows\System32\imagehlp.dll:imagehlp.dll (00007FF8F5760000), size: 118784 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\CRYPTSP.dll:CRYPTSP.dll (00007FF8F3840000), size: 98304 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5856
+C:\Windows\system32\rsaenh.dll:rsaenh.dll (00007FF8F2BA0000), size: 229376 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6093
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvgpucomp64.dll:nvgpucomp64.dll (00007FF8CB040000), size: 98623488 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.16.1088
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\Display.NvContainer\NvMessageBus.dll:NvMessageBus.dll (00007FF8E6B80000), size: 3555328 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 3.22.3719.8856
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\NvCamera\NvCamera64.dll:NvCamera64.dll (00007FF846F20000), size: 8925184 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 7.1.0.0
+C:\Windows\SYSTEM32\DINPUT8.dll:DINPUT8.dll (00007FF8A98D0000), size: 282624 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.1
+C:\Windows\SYSTEM32\XINPUT9_1_0.dll:XINPUT9_1_0.dll (00007FF8C1EB0000), size: 28672 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.1
+C:\Windows\SYSTEM32\WindowsCodecs.dll:WindowsCodecs.dll (00007FF8F1360000), size: 1794048 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6456
+C:\Windows\SYSTEM32\inputhost.dll:inputhost.dll (00007FF8D4DD0000), size: 1384448 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\PROPSYS.dll:PROPSYS.dll (00007FF8EFEB0000), size: 999424 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 7.0.19041.5794
+C:\Windows\SYSTEM32\CoreUIComponents.dll:CoreUIComponents.dll (00007FF8F0AE0000), size: 3518464 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\wintypes.dll:wintypes.dll (00007FF8F0980000), size: 1404928 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6456
+C:\Windows\SYSTEM32\ntmarta.dll:ntmarta.dll (00007FF8F2DF0000), size: 208896 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\NvMemMapStoragex.dll:NvMemMapStoragex.dll (00007FF8C9B30000), size: 1290240 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Windows\SYSTEM32\POWRPROF.dll:POWRPROF.dll (00007FF8F3A70000), size: 307200 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\UMPDC.dll:UMPDC.dll (00007FF8F3A50000), size: 73728 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvwgf2umx.dll:nvwgf2umx.dll (00007FF8C4580000), size: 89804800 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.16.1088
+C:\Windows\system32\nvspcap64.dll:nvspcap64.dll (00007FF8AC050000), size: 1458176 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 11.0.8.299
+C:\Windows\SYSTEM32\dxcore.dll:dxcore.dll (00007FF8ED380000), size: 241664 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvppex.dll:nvppex.dll (00007FF8A7A00000), size: 7499776 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.16.1088
+C:\Windows\SYSTEM32\gpapi.dll:gpapi.dll (00007FF8F2420000), size: 143360 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.4355
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\NvCamera\d3dcompiler_47_64.dll:d3dcompiler_47_64.dll (00007FF84A570000), size: 4771840 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.5074
+C:\Windows\SYSTEM32\nvapi64.dll:nvapi64.dll (00007FF8E7920000), size: 561152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.16.1088
+C:\Windows\system32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvapi64_impl.dll:nvapi64_impl.dll (00007FF8E73A0000), size: 5730304 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.16.1088
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvcuda64.dll:nvcuda64.dll (00007FF861DB0000), size: 32370688 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.16.1088
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvdxgdmal64.dll:nvdxgdmal64.dll (00007FF861CB0000), size: 716800 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvobjectloader64.dll:nvobjectloader64.dll (00007FF860CE0000), size: 14688256 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Windows\system32\wbem\wbemprox.dll:wbemprox.dll (00007FF8EB340000), size: 69632 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.4474
+C:\Windows\SYSTEM32\wbemcomn.dll:wbemcomn.dll (00007FF8ED4E0000), size: 589824 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\system32\wbem\wbemsvc.dll:wbemsvc.dll (00007FF8E9A20000), size: 81920 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.4474
+C:\Windows\system32\wbem\fastprox.dll:fastprox.dll (00007FF8E9A40000), size: 1097728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\amsi.dll:amsi.dll (00007FF8BE7C0000), size: 126976 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.4355
+C:\Windows\SYSTEM32\USERENV.dll:USERENV.dll (00007FF8F3B00000), size: 188416 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26070.9-0\MpOav.dll:MpOav.dll (00007FF861B20000), size: 667648 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 4.18.26070.9
+C:\Program Files (x86)\Kaspersky Lab\Kaspersky Endpoint Security for Windows\x64\antimalware_provider.dll:antimalware_provider.dll (00007FF8BE590000), size: 2277376 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 30.587.0.880
+C:\Windows\SYSTEM32\SspiCli.dll:SspiCli.dll (00007FF8F3AC0000), size: 204800 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6328
+
+========== OUTPUTTING STACK TRACE ==================
+
+SymInit: Symbol-SearchPath: '.;S:\SteamLibrary\steamapps\common\House Flipper 2;S:/SteamLibrary/steamapps/common/House Flipper 2/HouseFlipper2_Data/Plugins\x86_64;S:/SteamLibrary/steamapps/common/House Flipper 2/HouseFlipper2_Data/Plugins;S:\SteamLibrary\steamapps\common\House Flipper 2;C:\Windows;C:\Windows\system32;', symOptions: 534, UserName: 'john lee'
+OS-Version: 10.0.0
+S:\SteamLibrary\steamapps\common\House Flipper 2\HouseFlipper2.exe:HouseFlipper2.exe (00007FF664430000), size: 688128 (result: 0), SymType: '-exported-', PDB: 'S:\SteamLibrary\steamapps\common\House Flipper 2\HouseFlipper2.exe', fileVersion: 2022.3.51.40214
+C:\Windows\SYSTEM32\ntdll.dll:ntdll.dll (00007FF8F65B0000), size: 2064384 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\ntdll.dll', fileVersion: 10.0.19041.6456
+C:\Windows\System32\KERNEL32.DLL:KERNEL32.DLL (00007FF8F6470000), size: 794624 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\KERNEL32.DLL', fileVersion: 10.0.19041.5915
+C:\Windows\System32\KERNELBASE.dll:KERNELBASE.dll (00007FF8F42A0000), size: 3104768 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\KERNELBASE.dll', fileVersion: 10.0.19041.6280
+C:\Windows\SYSTEM32\apphelp.dll:apphelp.dll (00007FF8F11C0000), size: 606208 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\apphelp.dll', fileVersion: 10.0.19041.6157
+S:\SteamLibrary\steamapps\common\House Flipper 2\UnityPlayer.dll:UnityPlayer.dll (00007FF8477B0000), size: 31666176 (result: 0), SymType: '-exported-', PDB: 'S:\SteamLibrary\steamapps\common\House Flipper 2\UnityPlayer.dll', fileVersion: 2022.3.51.40214
+C:\Windows\System32\CRYPT32.dll:CRYPT32.dll (00007FF8F3E00000), size: 1429504 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\CRYPT32.dll', fileVersion: 10.0.19041.6157
+C:\Windows\System32\ucrtbase.dll:ucrtbase.dll (00007FF8F3C10000), size: 1048576 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\ucrtbase.dll', fileVersion: 10.0.19041.3636
+C:\Windows\System32\bcrypt.dll:bcrypt.dll (00007FF8F3F60000), size: 159744 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\bcrypt.dll', fileVersion: 10.0.19041.5369
+C:\Windows\System32\USER32.dll:USER32.dll (00007FF8F5400000), size: 1708032 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\USER32.dll', fileVersion: 10.0.19041.6456
+C:\Windows\System32\win32u.dll:win32u.dll (00007FF8F41F0000), size: 139264 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\win32u.dll', fileVersion: 10.0.19041.6456
+C:\Windows\System32\GDI32.dll:GDI32.dll (00007FF8F5790000), size: 176128 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\GDI32.dll', fileVersion: 10.0.19041.6157
+C:\Windows\System32\gdi32full.dll:gdi32full.dll (00007FF8F3F90000), size: 1150976 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\gdi32full.dll', fileVersion: 10.0.19041.6157
+C:\Windows\System32\msvcp_win.dll:msvcp_win.dll (00007FF8F3D60000), size: 643072 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\msvcp_win.dll', fileVersion: 10.0.19041.3636
+C:\Windows\System32\ole32.dll:ole32.dll (00007FF8F4AF0000), size: 1224704 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\ole32.dll', fileVersion: 10.0.19041.5915
+C:\Windows\System32\RPCRT4.dll:RPCRT4.dll (00007FF8F5BE0000), size: 1179648 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\RPCRT4.dll', fileVersion: 10.0.19041.6280
+C:\Windows\System32\combase.dll:combase.dll (00007FF8F50A0000), size: 3489792 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\combase.dll', fileVersion: 10.0.19041.6456
+C:\Windows\System32\SHLWAPI.dll:SHLWAPI.dll (00007FF8F4970000), size: 372736 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\SHLWAPI.dll', fileVersion: 10.0.19041.6392
+C:\Windows\SYSTEM32\VERSION.dll:VERSION.dll (00007FF8EAB00000), size: 40960 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\VERSION.dll', fileVersion: 10.0.19041.3636
+C:\Windows\System32\msvcrt.dll:msvcrt.dll (00007FF8F58A0000), size: 647168 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\msvcrt.dll', fileVersion: 7.0.19041.3636
+C:\Windows\System32\SETUPAPI.dll:SETUPAPI.dll (00007FF8F4C20000), size: 4653056 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\SETUPAPI.dll', fileVersion: 10.0.19041.5794
+C:\Windows\System32\cfgmgr32.dll:cfgmgr32.dll (00007FF8F3D10000), size: 319488 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\cfgmgr32.dll', fileVersion: 10.0.19041.3996
+C:\Windows\System32\ADVAPI32.dll:ADVAPI32.dll (00007FF8F4740000), size: 724992 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\ADVAPI32.dll', fileVersion: 10.0.19041.6328
+C:\Windows\System32\sechost.dll:sechost.dll (00007FF8F4800000), size: 651264 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\sechost.dll', fileVersion: 10.0.19041.6328
+C:\Windows\System32\SHELL32.dll:SHELL32.dll (00007FF8F5D00000), size: 7798784 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\SHELL32.dll', fileVersion: 10.0.19041.6456
+C:\Windows\System32\OLEAUT32.dll:OLEAUT32.dll (00007FF8F5B10000), size: 839680 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\OLEAUT32.dll', fileVersion: 10.0.19041.3636
+C:\Windows\System32\IMM32.dll:IMM32.dll (00007FF8F4710000), size: 192512 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\IMM32.dll', fileVersion: 10.0.19041.6157
+C:\Windows\System32\WS2_32.dll:WS2_32.dll (00007FF8F48A0000), size: 438272 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\WS2_32.dll', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\WINMM.dll:WINMM.dll (00007FF8E79B0000), size: 159744 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\WINMM.dll', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\OPENGL32.dll:OPENGL32.dll (00007FF86AFA0000), size: 1212416 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\OPENGL32.dll', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\WINHTTP.dll:WINHTTP.dll (00007FF8ECC40000), size: 1089536 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\WINHTTP.dll', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\dwmapi.dll:dwmapi.dll (00007FF8F1880000), size: 188416 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\dwmapi.dll', fileVersion: 10.0.19041.6157
+C:\Windows\SYSTEM32\HID.DLL:HID.DLL (00007FF8F2410000), size: 53248 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\HID.DLL', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\GLU32.dll:GLU32.dll (00007FF8E5730000), size: 180224 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\GLU32.dll', fileVersion: 10.0.19041.3636
+C:\program files (x86)\steam\gameoverlayrenderer64.dll:gameoverlayrenderer64.dll (00007FF8B6190000), size: 1798144 (result: 0), SymType: '-exported-', PDB: 'C:\program files (x86)\steam\gameoverlayrenderer64.dll', fileVersion: 10.87.82.64
+C:\Windows\System32\PSAPI.DLL:PSAPI.DLL (00007FF8F5780000), size: 32768 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\PSAPI.DLL', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\kernel.appcore.dll:kernel.appcore.dll (00007FF8F1A60000), size: 73728 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\kernel.appcore.dll', fileVersion: 10.0.19041.3758
+C:\Windows\System32\bcryptPrimitives.dll:bcryptPrimitives.dll (000001DA85EB0000), size: 532480 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\bcryptPrimitives.dll', fileVersion: 10.0.19041.5007
+C:\Windows\system32\uxtheme.dll:uxtheme.dll (00007FF8F1570000), size: 647168 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\system32\uxtheme.dll', fileVersion: 10.0.19041.5794
+C:\Windows\System32\shcore.dll:shcore.dll (00007FF8F5A60000), size: 708608 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\shcore.dll', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\windows.storage.dll:windows.storage.dll (00007FF8F1C60000), size: 8015872 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\windows.storage.dll', fileVersion: 10.0.19041.6456
+C:\Windows\SYSTEM32\Wldp.dll:Wldp.dll (00007FF8F3480000), size: 176128 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\Wldp.dll', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\profapi.dll:profapi.dll (00007FF8F3B40000), size: 147456 (result: 0), SymType: '-nosymbols-', PDB: 'C:\Windows\SYSTEM32\profapi.dll', fileVersion: 10.0.19041.6033
+S:\SteamLibrary\steamapps\common\House Flipper 2\GameAssembly.dll:GameAssembly.dll (00007FFFF87C0000), size: 126005248 (result: 0), SymType: '-exported-', PDB: 'S:\SteamLibrary\steamapps\common\House Flipper 2\GameAssembly.dll'
+S:\SteamLibrary\steamapps\common\House Flipper 2\baselib.dll:baselib.dll (00007FF86E240000), size: 430080 (result: 0), SymType: '-exported-', PDB: 'S:\SteamLibrary\steamapps\common\House Flipper 2\baselib.dll'
+C:\Windows\SYSTEM32\IPHLPAPI.DLL:IPHLPAPI.DLL (00007FF8F2F60000), size: 241664 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\IPHLPAPI.DLL', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\dbghelp.dll:dbghelp.dll (00007FF8E9C30000), size: 2101248 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\dbghelp.dll', fileVersion: 10.0.19041.5848
+C:\Windows\System32\clbcatq.dll:clbcatq.dll (00007FF8F5940000), size: 692224 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\clbcatq.dll', fileVersion: 2001.12.10941.16384
+C:\Windows\System32\CoreMessaging.dll:CoreMessaging.dll (00007FF8F0E40000), size: 991232 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\CoreMessaging.dll', fileVersion: 10.0.19041.5915
+S:\SteamLibrary\steamapps\common\House Flipper 2\NVUnityPlugin.DLL:NVUnityPlugin.DLL (00007FF851760000), size: 1609728 (result: 0), SymType: '-exported-', PDB: 'S:\SteamLibrary\steamapps\common\House Flipper 2\NVUnityPlugin.DLL'
+S:\SteamLibrary\steamapps\common\House Flipper 2\HouseFlipper2_Data\Plugins\x86_64\GfxPluginNativeRender-x64.dll:GfxPluginNativeRender-x64.dll (00007FF8B88B0000), size: 118784 (result: 0), SymType: '-exported-', PDB: 'S:\SteamLibrary\steamapps\common\House Flipper 2\HouseFlipper2_Data\Plugins\x86_64\GfxPluginNativeRender-x64.dll'
+C:\Windows\SYSTEM32\VCRUNTIME140_1.dll:VCRUNTIME140_1.dll (00007FF8E9810000), size: 49152 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\VCRUNTIME140_1.dll', fileVersion: 14.51.36247.0
+C:\Windows\SYSTEM32\MSVCP140.dll:MSVCP140.dll (00007FF8E37C0000), size: 643072 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\MSVCP140.dll', fileVersion: 14.51.36247.0
+C:\Windows\SYSTEM32\VCRUNTIME140.dll:VCRUNTIME140.dll (00007FF8E6310000), size: 180224 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\VCRUNTIME140.dll', fileVersion: 14.51.36247.0
+S:\SteamLibrary\steamapps\common\House Flipper 2\HouseFlipper2_Data\Plugins\x86_64\DynamicLibraryLoaderHelper-x64.dll:DynamicLibraryLoaderHelper-x64.dll (00007FF8C1ED0000), size: 28672 (result: 0), SymType: '-nosymbols-', PDB: 'S:\SteamLibrary\steamapps\common\House Flipper 2\HouseFlipper2_Data\Plugins\x86_64\DynamicLibraryLoaderHelper-x64.dll'
+C:\Windows\System32\MSCTF.dll:MSCTF.dll (000001DB8A660000), size: 1134592 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\MSCTF.dll', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\d3d11.dll:d3d11.dll (00007FF8EEC60000), size: 2506752 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\d3d11.dll', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\dxgi.dll:dxgi.dll (00007FF8F2450000), size: 1007616 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\dxgi.dll', fileVersion: 10.0.19041.5794
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvldumdx.dll:nvldumdx.dll (00007FF8D16B0000), size: 827392 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvldumdx.dll', fileVersion: 32.0.16.1088
+C:\Windows\SYSTEM32\msasn1.dll:msasn1.dll (00007FF8F3880000), size: 73728 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\msasn1.dll', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\cryptnet.dll:cryptnet.dll (00007FF8EA9F0000), size: 200704 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\cryptnet.dll', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\cryptbase.dll:cryptbase.dll (00007FF8F33F0000), size: 49152 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\cryptbase.dll', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\drvstore.dll:drvstore.dll (00007FF8EA130000), size: 1339392 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\drvstore.dll', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\devobj.dll:devobj.dll (00007FF8F38C0000), size: 208896 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\devobj.dll', fileVersion: 10.0.19041.5794
+C:\Windows\System32\wintrust.dll:wintrust.dll (00007FF8F4220000), size: 471040 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\wintrust.dll', fileVersion: 10.0.19041.6456
+C:\Windows\System32\imagehlp.dll:imagehlp.dll (00007FF8F5760000), size: 118784 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\imagehlp.dll', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\CRYPTSP.dll:CRYPTSP.dll (00007FF8F3840000), size: 98304 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\CRYPTSP.dll', fileVersion: 10.0.19041.5856
+C:\Windows\system32\rsaenh.dll:rsaenh.dll (00007FF8F2BA0000), size: 229376 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\system32\rsaenh.dll', fileVersion: 10.0.19041.6093
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvgpucomp64.dll:nvgpucomp64.dll (00007FF8CB040000), size: 98623488 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvgpucomp64.dll', fileVersion: 32.0.16.1088
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\Display.NvContainer\NvMessageBus.dll:NvMessageBus.dll (00007FF8E6B80000), size: 3555328 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\Display.NvContainer\NvMessageBus.dll', fileVersion: 3.22.3719.8856
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\NvCamera\NvCamera64.dll:NvCamera64.dll (00007FF846F20000), size: 8925184 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\NvCamera\NvCamera64.dll', fileVersion: 7.1.0.0
+C:\Windows\SYSTEM32\DINPUT8.dll:DINPUT8.dll (00007FF8A98D0000), size: 282624 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\DINPUT8.dll', fileVersion: 10.0.19041.1
+C:\Windows\SYSTEM32\XINPUT9_1_0.dll:XINPUT9_1_0.dll (00007FF8C1EB0000), size: 28672 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\XINPUT9_1_0.dll', fileVersion: 10.0.19041.1
+C:\Windows\SYSTEM32\WindowsCodecs.dll:WindowsCodecs.dll (00007FF8F1360000), size: 1794048 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\WindowsCodecs.dll', fileVersion: 10.0.19041.6456
+C:\Windows\SYSTEM32\inputhost.dll:inputhost.dll (00007FF8D4DD0000), size: 1384448 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\inputhost.dll', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\PROPSYS.dll:PROPSYS.dll (00007FF8EFEB0000), size: 999424 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\PROPSYS.dll', fileVersion: 7.0.19041.5794
+C:\Windows\SYSTEM32\CoreUIComponents.dll:CoreUIComponents.dll (00007FF8F0AE0000), size: 3518464 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\CoreUIComponents.dll', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\wintypes.dll:wintypes.dll (00007FF8F0980000), size: 1404928 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\wintypes.dll', fileVersion: 10.0.19041.6456
+C:\Windows\SYSTEM32\ntmarta.dll:ntmarta.dll (00007FF8F2DF0000), size: 208896 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\ntmarta.dll', fileVersion: 10.0.19041.3636
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\NvMemMapStoragex.dll:NvMemMapStoragex.dll (00007FF8C9B30000), size: 1290240 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\NvMemMapStoragex.dll'
+C:\Windows\SYSTEM32\POWRPROF.dll:POWRPROF.dll (00007FF8F3A70000), size: 307200 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\POWRPROF.dll', fileVersion: 10.0.19041.3636
+C:\Windows\SYSTEM32\UMPDC.dll:UMPDC.dll (00007FF8F3A50000), size: 73728 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\UMPDC.dll'
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvwgf2umx.dll:nvwgf2umx.dll (00007FF8C4580000), size: 89804800 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvwgf2umx.dll', fileVersion: 32.0.16.1088
+C:\Windows\system32\nvspcap64.dll:nvspcap64.dll (00007FF8AC050000), size: 1458176 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\system32\nvspcap64.dll', fileVersion: 11.0.8.299
+C:\Windows\SYSTEM32\dxcore.dll:dxcore.dll (00007FF8ED380000), size: 241664 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\dxcore.dll', fileVersion: 10.0.19041.5794
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvppex.dll:nvppex.dll (00007FF8A7A00000), size: 7499776 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvppex.dll', fileVersion: 32.0.16.1088
+C:\Windows\SYSTEM32\gpapi.dll:gpapi.dll (00007FF8F2420000), size: 143360 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\gpapi.dll', fileVersion: 10.0.19041.4355
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\NvCamera\d3dcompiler_47_64.dll:d3dcompiler_47_64.dll (00007FF84A570000), size: 4771840 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\NvCamera\d3dcompiler_47_64.dll', fileVersion: 10.0.26100.5074
+C:\Windows\SYSTEM32\nvapi64.dll:nvapi64.dll (00007FF8E7920000), size: 561152 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\nvapi64.dll', fileVersion: 32.0.16.1088
+C:\Windows\system32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvapi64_impl.dll:nvapi64_impl.dll (00007FF8E73A0000), size: 5730304 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\system32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvapi64_impl.dll', fileVersion: 32.0.16.1088
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvcuda64.dll:nvcuda64.dll (00007FF861DB0000), size: 32370688 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvcuda64.dll', fileVersion: 32.0.16.1088
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvdxgdmal64.dll:nvdxgdmal64.dll (00007FF861CB0000), size: 716800 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvdxgdmal64.dll'
+C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvobjectloader64.dll:nvobjectloader64.dll (00007FF860CE0000), size: 14688256 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_0373d825005116d0\nvobjectloader64.dll'
+C:\Windows\system32\wbem\wbemprox.dll:wbemprox.dll (00007FF8EB340000), size: 69632 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\system32\wbem\wbemprox.dll', fileVersion: 10.0.19041.4474
+C:\Windows\SYSTEM32\wbemcomn.dll:wbemcomn.dll (00007FF8ED4E0000), size: 589824 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\wbemcomn.dll', fileVersion: 10.0.19041.5794
+C:\Windows\system32\wbem\wbemsvc.dll:wbemsvc.dll (00007FF8E9A20000), size: 81920 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\system32\wbem\wbemsvc.dll', fileVersion: 10.0.19041.4474
+C:\Windows\system32\wbem\fastprox.dll:fastprox.dll (00007FF8E9A40000), size: 1097728 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\system32\wbem\fastprox.dll', fileVersion: 10.0.19041.5794
+C:\Windows\SYSTEM32\amsi.dll:amsi.dll (00007FF8BE7C0000), size: 126976 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\amsi.dll', fileVersion: 10.0.19041.4355
+C:\Windows\SYSTEM32\USERENV.dll:USERENV.dll (00007FF8F3B00000), size: 188416 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\USERENV.dll', fileVersion: 10.0.19041.5794
+C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26070.9-0\MpOav.dll:MpOav.dll (00007FF861B20000), size: 667648 (result: 0), SymType: '-exported-', PDB: 'C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26070.9-0\MpOav.dll', fileVersion: 4.18.26070.9
+C:\Program Files (x86)\Kaspersky Lab\Kaspersky Endpoint Security for Windows\x64\antimalware_provider.dll:antimalware_provider.dll (00007FF8BE590000), size: 2277376 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files (x86)\Kaspersky Lab\Kaspersky Endpoint Security for Windows\x64\antimalware_provider.dll', fileVersion: 30.587.0.880
+C:\Windows\SYSTEM32\SspiCli.dll:SspiCli.dll (00007FF8F3AC0000), size: 204800 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\SYSTEM32\SspiCli.dll', fileVersion: 10.0.19041.6328
+  ERROR: SymGetSymFromAddr64, GetLastError: '企圖存取不正確的位址。
+' (Address: 00007FF847F2A0D0)
+0x00007FF847F2A0D0 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: '企圖存取不正確的位址。
+' (Address: 00007FF847F29A4E)
+0x00007FF847F29A4E (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: '企圖存取不正確的位址。
+' (Address: 00007FF847F9CC09)
+0x00007FF847F9CC09 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: '企圖存取不正確的位址。
+' (Address: 00007FF847F9C7F3)
+0x00007FF847F9C7F3 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: '企圖存取不正確的位址。
+' (Address: 00007FF847F8A86B)
+0x00007FF847F8A86B (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: '企圖存取不正確的位址。
+' (Address: 00007FF847F8AF08)
+0x00007FF847F8AF08 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: '企圖存取不正確的位址。
+' (Address: 00007FF847B1D9BA)
+0x00007FF847B1D9BA (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: '企圖存取不正確的位址。
+' (Address: 00007FF84791AB36)
+0x00007FF84791AB36 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: '企圖存取不正確的位址。
+' (Address: 00007FF847B1EA74)
+0x00007FF847B1EA74 (UnityPlayer) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: '企圖存取不正確的位址。
+' (Address: 00007FF847FB75D3)
+0x00007FF847FB75D3 (UnityPlayer) (function-name not available)
+0x00007FF847FB7F4B (UnityPlayer) UnityMain
+  ERROR: SymGetSymFromAddr64, GetLastError: '企圖存取不正確的位址。
+' (Address: 00007FF6644311F2)
+0x00007FF6644311F2 (HouseFlipper2) (function-name not available)
+0x00007FF8F6487374 (KERNEL32) BaseThreadInitThunk
+0x00007FF8F65FCC91 (ntdll) RtlUserThreadStart
+
+========== END OF STACKTRACE ===========
+
+A crash has been intercepted by the crash handler. For call stack and other details, see the latest crash report generated in:
+ * C:/Users/JOHNLE~1/AppData/Local/Temp/Frozen District/House Flipper 2/Crashes
