@@ -1,0 +1,4 @@
+(s)|{"appid":"a2201533-b713-4b97-ae44-dc7a9ac83c5a","userid":"a5ac5c154e294ef47bb846ed47c00ff4","sessionid":5350438335511845187,"platform":"WindowsPlayer","platformid":2,"sdk_ver":"u6000.3.7f1","runMode":"human-hub","sdk_rev":"696ec25a53d1","session_count":11,"localprojectid":"10b2e018e46924443931bb43b0c43679","build_guid":"b9636f7db44940b0a28477690263ddc2","deviceid":"9536654617e7265586996b36fb4b2c276ca75f87","identity_token":"a5ac5c154e294ef47bb846ed47c00ff4"}
+(g)|2
+{"type":"analytics.appRunning.v1","msg":{"duration":331,"local_time_offset":-28800000,"ts":1786985712054,"t_since_start":354004265}}
+{"type":"analytics.input_shutdown.v1","msg":{"max_num_devices":5,"max_state_size_in_bytes":1020,"total_event_bytes":177144,"total_event_count":3192,"total_frame_count":11290,"total_event_processing_time":0.40064311027526858,"assembly_info":"Unity.InputSystem, Version=1.18.0.0, Culture=neutral, PublicKeyToken=null","ts":1786985749510,"t_since_start":391460590}}
